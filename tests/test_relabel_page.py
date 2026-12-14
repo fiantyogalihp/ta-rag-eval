@@ -259,6 +259,26 @@ def test_build_page_tmp(blank_sheet, env, tmp_path):
     assert INSTR in html and "http" not in html
 
 
+def test_build_page_title_and_reason_hint_defaults_and_escaping(blank_sheet, env, tmp_path):
+    _, out = _build(blank_sheet, env, tmp_path)
+    base = out.read_text(encoding="utf-8")
+    assert base.count("<title>Halaman relabel</title>") == 1 and base.count('<label for="reason" class="hint">Alasan (opsional)</label>') == 1
+    assert not re.search("__(TITLE|REASON_HINT|LIB|DATA)__", base)
+    hint, title = 'Alasan <b>wajib</b> & "ya"', "Judul <i>& uji"
+    _, out2 = _build(blank_sheet, env, tmp_path, out_html=tmp_path / "out2.html", reason_hint=hint, page_title=title)
+    custom = out2.read_text(encoding="utf-8")
+    assert "<title>Judul &lt;i&gt;&amp; uji</title>" in custom
+    assert '>Alasan &lt;b&gt;wajib&lt;/b&gt; &amp; &quot;ya&quot;</label>' in custom
+    assert "<b>wajib" not in custom and "<i>&" not in custom
+    back = custom.replace("Judul &lt;i&gt;&amp; uji", "Halaman relabel").replace("Alasan &lt;b&gt;wajib&lt;/b&gt; &amp; &quot;ya&quot;", "Alasan (opsional)")
+    assert back == base  # hanya dua tempat itu yang berubah
+
+
+def test_template_has_title_and_hint_tokens_once():
+    tpl = (REPO / "src" / "ta_rag" / "relabel_page_template.html").read_text(encoding="utf-8")
+    assert tpl.count("<title>__TITLE__</title>") == 1 and tpl.count("__REASON_HINT__") == 1
+
+
 def test_build_page_probe_has_no_image(blank_sheet, env, tmp_path):
     pdfs, cases = env
     rows = [json.loads(x) for x in cases.read_text(encoding="utf-8").splitlines()]

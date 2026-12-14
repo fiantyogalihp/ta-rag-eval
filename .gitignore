@@ -23,3 +23,10 @@ data/qa/*/ocr_*
 data/relabel_page/
 # bukti kirim S30 memuat nama, NIM, dan email (data pribadi); tetap lokal, hash tercatat di ledger
 data/agent/pre_evaluator_sent*
+
+# Ruflo local secrets and runtime data
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/

@@ -1,0 +1,542 @@
+{
+  "meta": {
+    "split": "test",
+    "created_at": "2026-11-27T05:37:38+00:00",
+    "criteria": {
+      "path": "docs/kriteria_validasi_mutasi_20261127.md",
+      "sha256": "53746ec57694bf6a9b1aab81aac0ab8b23f91f32f92b5f0a606cd1c8a04fd329"
+    },
+    "inputs": {
+      "mutants_jsonl": {
+        "path": "data/labels/mutants.jsonl",
+        "sha256": "474da05609643365e5d5935649d19e6f80a187a15ea215a1dd8a6ba777d894ad"
+      },
+      "labels_all_jsonl": {
+        "path": "data/labels/labels_all.jsonl",
+        "sha256": "e189301c10bae5e3af8d641c4b34353952a5362090f52073ae4e06adffa4fc94"
+      },
+      "splits_json": {
+        "path": "data/results/I/splits.json",
+        "sha256": "df0ea79b6c301b2429e38a3ebe1696a9f7ef1096b602ecbe1f39256e4b24170a"
+      },
+      "manifest_csv": {
+        "path": "data/labels/mutants_manifest.csv",
+        "sha256": "53fbc7d0513e69b66fb017702d97ddea27d28e7abd63d0eca67663f96c68bd4e"
+      },
+      "cases_jsonl": {
+        "path": "data/cases/questions_draft.jsonl",
+        "sha256": "5a02a2d3efabc22950bd043a4b570921c38f8397f9014fea626f5aa710b5229c"
+      }
+    },
+    "blank_sha256": "a33a0c66a78e6e9030a519569f2f3e8441758aa1b2df6d15ea536e0fa2fca72f"
+  },
+  "items": {
+    "O01": {
+      "jenis": "asli",
+      "answer_id": "run1:T01",
+      "case_id": "T01",
+      "family": null,
+      "slot": null
+    },
+    "M01": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T01",
+      "case_id": "T01",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O01",
+      "mutated_from_answer_id": "run1:T01",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O02": {
+      "jenis": "asli",
+      "answer_id": "run1:T07",
+      "case_id": "T07",
+      "family": null,
+      "slot": null
+    },
+    "M02": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T07",
+      "case_id": "T07",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O02",
+      "mutated_from_answer_id": "run1:T07",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M03": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T07",
+      "case_id": "T07",
+      "family": "clause_deletion",
+      "slot": 2,
+      "original_item_id": "O02",
+      "mutated_from_answer_id": "run1:T07",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O03": {
+      "jenis": "asli",
+      "answer_id": "run1:T10",
+      "case_id": "T10",
+      "family": null,
+      "slot": null
+    },
+    "M04": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T10",
+      "case_id": "T10",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O03",
+      "mutated_from_answer_id": "run1:T10",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O04": {
+      "jenis": "asli",
+      "answer_id": "run1:T13",
+      "case_id": "T13",
+      "family": null,
+      "slot": null
+    },
+    "M05": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T13",
+      "case_id": "T13",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O04",
+      "mutated_from_answer_id": "run1:T13",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M06": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T13",
+      "case_id": "T13",
+      "family": "unit",
+      "slot": 2,
+      "original_item_id": "O04",
+      "mutated_from_answer_id": "run1:T13",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O05": {
+      "jenis": "asli",
+      "answer_id": "run1:T14",
+      "case_id": "T14",
+      "family": null,
+      "slot": null
+    },
+    "M07": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T14",
+      "case_id": "T14",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O05",
+      "mutated_from_answer_id": "run1:T14",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O06": {
+      "jenis": "asli",
+      "answer_id": "run1:T16",
+      "case_id": "T16",
+      "family": null,
+      "slot": null
+    },
+    "M08": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T16",
+      "case_id": "T16",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O06",
+      "mutated_from_answer_id": "run1:T16",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M09": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T16",
+      "case_id": "T16",
+      "family": "negation",
+      "slot": 2,
+      "original_item_id": "O06",
+      "mutated_from_answer_id": "run1:T16",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O07": {
+      "jenis": "asli",
+      "answer_id": "run1:T17",
+      "case_id": "T17",
+      "family": null,
+      "slot": null
+    },
+    "M10": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T17",
+      "case_id": "T17",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O07",
+      "mutated_from_answer_id": "run1:T17",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O08": {
+      "jenis": "asli",
+      "answer_id": "run1:T24",
+      "case_id": "T24",
+      "family": null,
+      "slot": null
+    },
+    "M11": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T24",
+      "case_id": "T24",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O08",
+      "mutated_from_answer_id": "run1:T24",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M12": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T24",
+      "case_id": "T24",
+      "family": "unit",
+      "slot": 2,
+      "original_item_id": "O08",
+      "mutated_from_answer_id": "run1:T24",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O09": {
+      "jenis": "asli",
+      "answer_id": "run1:T25",
+      "case_id": "T25",
+      "family": null,
+      "slot": null
+    },
+    "M13": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T25",
+      "case_id": "T25",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O09",
+      "mutated_from_answer_id": "run1:T25",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M14": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T25",
+      "case_id": "T25",
+      "family": "negation",
+      "slot": 2,
+      "original_item_id": "O09",
+      "mutated_from_answer_id": "run1:T25",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O10": {
+      "jenis": "asli",
+      "answer_id": "run1:T27",
+      "case_id": "T27",
+      "family": null,
+      "slot": null
+    },
+    "M15": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T27",
+      "case_id": "T27",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O10",
+      "mutated_from_answer_id": "run1:T27",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M16": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T27",
+      "case_id": "T27",
+      "family": "negation",
+      "slot": 2,
+      "original_item_id": "O10",
+      "mutated_from_answer_id": "run1:T27",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O11": {
+      "jenis": "asli",
+      "answer_id": "run1:T32",
+      "case_id": "T32",
+      "family": null,
+      "slot": null
+    },
+    "M17": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T32",
+      "case_id": "T32",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O11",
+      "mutated_from_answer_id": "run1:T32",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M18": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T32",
+      "case_id": "T32",
+      "family": "unit",
+      "slot": 2,
+      "original_item_id": "O11",
+      "mutated_from_answer_id": "run1:T32",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O12": {
+      "jenis": "asli",
+      "answer_id": "run1:T33",
+      "case_id": "T33",
+      "family": null,
+      "slot": null
+    },
+    "M19": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T33",
+      "case_id": "T33",
+      "family": "date",
+      "slot": 1,
+      "original_item_id": "O12",
+      "mutated_from_answer_id": "run1:T33",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M20": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T33",
+      "case_id": "T33",
+      "family": "negation",
+      "slot": 2,
+      "original_item_id": "O12",
+      "mutated_from_answer_id": "run1:T33",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O13": {
+      "jenis": "asli",
+      "answer_id": "run1:T40",
+      "case_id": "T40",
+      "family": null,
+      "slot": null
+    },
+    "M21": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T40",
+      "case_id": "T40",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O13",
+      "mutated_from_answer_id": "run1:T40",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M22": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T40",
+      "case_id": "T40",
+      "family": "unit",
+      "slot": 2,
+      "original_item_id": "O13",
+      "mutated_from_answer_id": "run1:T40",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O14": {
+      "jenis": "asli",
+      "answer_id": "run1:T42",
+      "case_id": "T42",
+      "family": null,
+      "slot": null
+    },
+    "M23": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T42",
+      "case_id": "T42",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O14",
+      "mutated_from_answer_id": "run1:T42",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M24": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T42",
+      "case_id": "T42",
+      "family": "clause_deletion",
+      "slot": 2,
+      "original_item_id": "O14",
+      "mutated_from_answer_id": "run1:T42",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O15": {
+      "jenis": "asli",
+      "answer_id": "run1:T44",
+      "case_id": "T44",
+      "family": null,
+      "slot": null
+    },
+    "M25": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T44",
+      "case_id": "T44",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O15",
+      "mutated_from_answer_id": "run1:T44",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M26": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T44",
+      "case_id": "T44",
+      "family": "negation",
+      "slot": 2,
+      "original_item_id": "O15",
+      "mutated_from_answer_id": "run1:T44",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O16": {
+      "jenis": "asli",
+      "answer_id": "run1:T49",
+      "case_id": "T49",
+      "family": null,
+      "slot": null
+    },
+    "M27": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T49",
+      "case_id": "T49",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O16",
+      "mutated_from_answer_id": "run1:T49",
+      "cek_mesin_V2": "TIDAK",
+      "v2_alasan": "penggantian menurut manifest tidak menghasilkan jawaban mutasi"
+    },
+    "M28": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T49",
+      "case_id": "T49",
+      "family": "negation",
+      "slot": 2,
+      "original_item_id": "O16",
+      "mutated_from_answer_id": "run1:T49",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O17": {
+      "jenis": "asli",
+      "answer_id": "run1:T52",
+      "case_id": "T52",
+      "family": null,
+      "slot": null
+    },
+    "M29": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T52",
+      "case_id": "T52",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O17",
+      "mutated_from_answer_id": "run1:T52",
+      "cek_mesin_V2": "TIDAK",
+      "v2_alasan": "penggantian menurut manifest tidak menghasilkan jawaban mutasi"
+    },
+    "M30": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T52",
+      "case_id": "T52",
+      "family": "clause_deletion",
+      "slot": 2,
+      "original_item_id": "O17",
+      "mutated_from_answer_id": "run1:T52",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O18": {
+      "jenis": "asli",
+      "answer_id": "run1:T56",
+      "case_id": "T56",
+      "family": null,
+      "slot": null
+    },
+    "M31": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T56",
+      "case_id": "T56",
+      "family": "numeric_value",
+      "slot": 1,
+      "original_item_id": "O18",
+      "mutated_from_answer_id": "run1:T56",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M32": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T56",
+      "case_id": "T56",
+      "family": "unit",
+      "slot": 2,
+      "original_item_id": "O18",
+      "mutated_from_answer_id": "run1:T56",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "O19": {
+      "jenis": "asli",
+      "answer_id": "run1:T59",
+      "case_id": "T59",
+      "family": null,
+      "slot": null
+    },
+    "M33": {
+      "jenis": "mutasi",
+      "answer_id": "M1:T59",
+      "case_id": "T59",
+      "family": "negation",
+      "slot": 1,
+      "original_item_id": "O19",
+      "mutated_from_answer_id": "run1:T59",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    },
+    "M34": {
+      "jenis": "mutasi",
+      "answer_id": "M2:T59",
+      "case_id": "T59",
+      "family": "clause_deletion",
+      "slot": 2,
+      "original_item_id": "O19",
+      "mutated_from_answer_id": "run1:T59",
+      "cek_mesin_V2": "YA",
+      "v2_alasan": ""
+    }
+  }
+}

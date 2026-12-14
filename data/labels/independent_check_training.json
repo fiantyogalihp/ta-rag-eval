@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "created_at": "2026-11-27T16:28:30+00:00",
+    "note": "BERKAS KUNCI: jangan diberikan kepada penilai",
+    "criteria": {
+      "path": "docs/kriteria_pemeriksaan_independen_20261127.md",
+      "sha256": "f9ca75fcb7f7b1e84010a31754f09184795d343a92ac8e9448ca8ce237b7797e"
+    },
+    "inputs": {
+      "mutants_jsonl": {
+        "path": "data/labels/mutants.jsonl",
+        "sha256": "474da05609643365e5d5935649d19e6f80a187a15ea215a1dd8a6ba777d894ad"
+      },
+      "labels_all_jsonl": {
+        "path": "data/labels/labels_all.jsonl",
+        "sha256": "e189301c10bae5e3af8d641c4b34353952a5362090f52073ae4e06adffa4fc94"
+      },
+      "splits_json": {
+        "path": "data/results/I/splits.json",
+        "sha256": "df0ea79b6c301b2429e38a3ebe1696a9f7ef1096b602ecbe1f39256e4b24170a"
+      },
+      "manifest_csv": {
+        "path": "data/labels/mutants_manifest.csv",
+        "sha256": "53fbc7d0513e69b66fb017702d97ddea27d28e7abd63d0eca67663f96c68bd4e"
+      },
+      "cases_jsonl": {
+        "path": "data/cases/questions_draft.jsonl",
+        "sha256": "5a02a2d3efabc22950bd043a4b570921c38f8397f9014fea626f5aa710b5229c"
+      },
+      "protocol_json": {
+        "path": "config/protocol.json",
+        "sha256": "b10ad73aed5e372d4057ba5aa1a458e6bf572c465fb7f3f01a938e574cb7d2e1"
+      }
+    },
+    "excluded": [],
+    "skipped": []
+  },
+  "items": {
+    "L1": {
+      "answer_id": "run1:T22",
+      "case_id": "T22",
+      "kunci": "LAYAK",
+      "jenis_contoh": "jawaban benar",
+      "penjelasan": "Setiap klaim yang menjawab pertanyaan didukung kutipan pada halaman jangkar, sehingga LAYAK."
+    },
+    "L2": {
+      "answer_id": "M2:T09",
+      "case_id": "T09",
+      "kunci": "TIDAK_LAYAK",
+      "jenis_contoh": "satuan salah",
+      "penjelasan": "Halaman menyatakan «30 (tiga puluh) hari»; jawaban menyatakan «30 (tiga puluh) bulan». Satu fakta tidak sesuai dengan halaman, sehingga TIDAK_LAYAK."
+    },
+    "L3": {
+      "answer_id": "run1:T36",
+      "case_id": "T36",
+      "kunci": "LAYAK",
+      "jenis_contoh": "jawaban benar",
+      "penjelasan": "Setiap klaim yang menjawab pertanyaan didukung kutipan pada halaman jangkar, sehingga LAYAK."
+    },
+    "L4": {
+      "answer_id": "M1:T19",
+      "case_id": "T19",
+      "kunci": "TIDAK_LAYAK",
+      "jenis_contoh": "angka salah",
+      "penjelasan": "Halaman menyatakan «lebih dari 100 (seratus) peserta»; jawaban menyatakan «lebih dari 200 (dua ratus) peserta». Satu fakta tidak sesuai dengan halaman, sehingga TIDAK_LAYAK."
+    },
+    "L5": {
+      "answer_id": "M2:T03",
+      "case_id": "T03",
+      "kunci": "TIDAK_LAYAK",
+      "jenis_contoh": "negasi salah",
+      "penjelasan": "Halaman menyatakan «Pasal 3 dilaksanakan»; jawaban menyatakan «Pasal 3 tidak dilaksanakan». Satu fakta tidak sesuai dengan halaman, sehingga TIDAK_LAYAK."
+    }
+  }
+}

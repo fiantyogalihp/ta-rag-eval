@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 from datetime import datetime
+from html import escape
 from pathlib import Path
 
 from . import corpus, labeling, ocr_check
@@ -66,7 +67,39 @@ def _validate_sheet(rows: list[dict]) -> list[str]:
     return cols
 
 
-def build_page(sheet_csv, cases_jsonl, pdf_dir, out_html, download_name: str, not_before: str | None = None, dpi: int = 100) -> dict:
+def pdf_checked(c: dict, pdf_dir, sha_ok: dict) -> Path:
+    """PDF kasus ada dan SHA256-nya cocok dengan berkas kasus; hasil periksa di-cache di `sha_ok` (dipakai juga oleh mutation_check)."""
+    for k in ("source_file", "source_pdf_sha256"):
+        if not c.get(k):
+            raise ValueError(f"kasus {c['case_id']} tidak memiliki {k}")
+    pdf = Path(pdf_dir) / c["source_file"]
+    if not pdf.is_file():
+        raise ValueError(f"PDF tidak ada: {pdf}")
+    sk = (pdf, c["source_pdf_sha256"])
+    if sk not in sha_ok:
+        sha_ok[sk] = corpus.sha256_file(pdf) == c["source_pdf_sha256"]
+    if not sha_ok[sk]:
+        raise ValueError(f"SHA256 PDF tidak cocok dengan berkas kasus: {c['source_file']}")
+    return pdf
+
+
+def render_images(pdfs: dict, dpi: int) -> dict:
+    """{kunci: (pdf, halaman)} -> {kunci: data-URI PNG}."""
+    images = {}
+    for key, (pdf, page) in pdfs.items():
+        with tempfile.TemporaryDirectory() as td:  # satu direktori per render: p{page}.png sama untuk PDF berbeda
+            try:
+                png = ocr_check.render_page(pdf, page, dpi, Path(td))
+            except subprocess.CalledProcessError as exc:
+                raise ValueError(f"gagal merender {key}: {exc.stderr.decode('utf-8', 'replace').strip()}") from exc
+            except FileNotFoundError as exc:
+                raise ValueError(f"gagal merender {key}: pdftoppm tidak ditemukan (pasang poppler-utils)") from exc
+            images[key] = "data:image/png;base64," + base64.b64encode(png.read_bytes()).decode("ascii")
+    return images
+
+
+def build_page(sheet_csv, cases_jsonl, pdf_dir, out_html, download_name: str, not_before: str | None = None, dpi: int = 100,
+               reason_hint: str = "Alasan (opsional)", page_title: str = "Halaman relabel") -> dict:
     labeling._guard_new(out_html)
     rows = labeling._read_csv(sheet_csv)
     columns = _validate_sheet(rows)
@@ -92,39 +125,20 @@ def build_page(sheet_csv, cases_jsonl, pdf_dir, out_html, download_name: str, no
             continue  # probe: tidak ada halaman jangkar, tidak ada gambar
         if not isinstance(c["source_page"], int) or isinstance(c["source_page"], bool) or c["source_page"] < 1:
             raise ValueError(f"source_page tidak sah untuk {r['case_id']}: {c['source_page']!r}")
-        for k in ("source_file", "source_pdf_sha256"):
-            if not c.get(k):
-                raise ValueError(f"kasus {r['case_id']} tidak memiliki {k}")
-        pdf = Path(pdf_dir) / c["source_file"]
-        if not pdf.is_file():
-            raise ValueError(f"PDF tidak ada: {pdf}")
-        sk = (pdf, c["source_pdf_sha256"])
-        if sk not in sha_ok:
-            sha_ok[sk] = corpus.sha256_file(pdf) == c["source_pdf_sha256"]
-        if not sha_ok[sk]:
-            raise ValueError(f"SHA256 PDF tidak cocok dengan berkas kasus: {c['source_file']}")
+        pdf = pdf_checked(c, pdf_dir, sha_ok)
         key = f"{c['source_file']}#{c['source_page']}"
         page_of[r["case_id"]] = key
         pdfs[key] = (pdf, c["source_page"])
 
-    images = {}
-    for key, (pdf, page) in pdfs.items():
-        with tempfile.TemporaryDirectory() as td:  # satu direktori per render: p{page}.png sama untuk PDF berbeda
-            try:
-                png = ocr_check.render_page(pdf, page, dpi, Path(td))
-            except subprocess.CalledProcessError as exc:
-                raise ValueError(f"gagal merender {key}: {exc.stderr.decode('utf-8', 'replace').strip()}") from exc
-            except FileNotFoundError as exc:
-                raise ValueError(f"gagal merender {key}: pdftoppm tidak ditemukan (pasang poppler-utils)") from exc
-            images[key] = "data:image/png;base64," + base64.b64encode(png.read_bytes()).decode("ascii")
+    images = render_images(pdfs, dpi)
 
     sheet_sha = corpus.sha256_file(Path(sheet_csv))
     payload = {"columns": columns, "rows": rows, "images": images, "page_of": page_of, "sheet_sha256": sheet_sha,
                "download_name": download_name, "not_before_ms": nb_ms, "not_before_text": nb_text}
     data_json = json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c")
     lib = (HERE / "relabel_page.js").read_text(encoding="utf-8")
-    parts = {"__LIB__": lib, "__DATA__": data_json}
-    html = re.sub("__LIB__|__DATA__", lambda m: parts[m.group(0)], (HERE / "relabel_page_template.html").read_text(encoding="utf-8"))  # sekali jalan: isi tak diproses ulang
+    parts = {"__LIB__": lib, "__DATA__": data_json, "__TITLE__": escape(page_title), "__REASON_HINT__": escape(reason_hint)}
+    html = re.sub("__LIB__|__DATA__|__TITLE__|__REASON_HINT__", lambda m: parts[m.group(0)], (HERE / "relabel_page_template.html").read_text(encoding="utf-8"))  # sekali jalan: isi tak diproses ulang
     out = Path(out_html)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")

@@ -415,3 +415,60 @@ def test_build_report_appends_the_quote_level_sensitivity_section_only_when_stag
     R.build_report(tmp_path / "res", cp, lp, tmp_path / "old")
     old = (tmp_path / "old" / "stage2.md").read_text(encoding="utf-8")
     assert "Sensitivitas" not in old and new.startswith(old) and new != old  # berkas lama tetap sama; yang baru = lama + satu bagian
+
+
+def _naskah_rows(xkey):
+    # sintetis (bukan hasil penelitian); batas CI sengaja ada tetapi tidak boleh digambar; baris tengah: FAR tak terdefinisi
+    band = {"car_R_lo95": "0.1", "car_R_hi95": "0.9", "far_M_lo95": "0.2", "far_M_hi95": "0.8"}
+    return [{xkey: "0.0", "car_R": "0.25", "far_M": "0.5", **band},
+            {xkey: "0.5", "car_R": "0.75", "far_M": "", **band, "far_M_lo95": "", "far_M_hi95": ""},
+            {xkey: "1.0", "car_R": "1.0", "far_M": "0.125", **band}]
+
+
+def _run_figures_naskah(tmp_path, monkeypatch):
+    """Jalankan figures_naskah pada data sintetis di tmp_path; kembalikan {nama berkas: (Figure, dpi)} dari savefig. fill_between dibuat gagal."""
+    import matplotlib.axes
+    import matplotlib.figure
+
+    saved, real_savefig = {}, matplotlib.figure.Figure.savefig
+
+    def spy(self, fname, *args, **kwargs):
+        saved[Path(fname).name] = (self, kwargs.get("dpi"))
+        return real_savefig(self, fname, *args, **kwargs)
+
+    def no_band(*args, **kwargs):
+        raise AssertionError("figures_naskah tidak boleh menggambar pita")
+
+    monkeypatch.setattr(matplotlib.axes.Axes, "fill_between", no_band)
+    monkeypatch.setattr(matplotlib.figure.Figure, "savefig", spy)
+    R.figures_naskah(_naskah_rows("w_s"), _naskah_rows("accept"), tmp_path)
+    return saved
+
+
+def test_figures_naskah_writes_two_plain_figures_with_the_specified_axis_labels_and_legend(tmp_path, monkeypatch):
+    from matplotlib.image import imread
+
+    saved = _run_figures_naskah(tmp_path, monkeypatch)
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["fig_stage_A_naskah.png", "fig_stage_B_naskah.png"]
+    for name, xlabel in (("fig_stage_A_naskah.png", "Bobot skor semantik w_s (%)"), ("fig_stage_B_naskah.png", "Ambang ACCEPT t (%)")):
+        fig, dpi = saved[name]
+        (ax,) = fig.axes
+        assert (ax.get_xlabel(), ax.get_ylabel()) == (xlabel, "Persentase (%)")
+        assert [t.get_text() for t in ax.get_legend().get_texts()] == ["CAR: jawaban asli LAYAK yang diterima", "FAR: mutasi yang diterima"]
+        assert [ax.get_title(loc) for loc in ("center", "left", "right")] == ["", "", ""] and fig.texts == []  # judul dimuat caption naskah
+        assert len(ax.lines) == 2 and len(ax.collections) == 0  # hanya dua kurva: tanpa pita, bilah galat, atau interval lain
+        assert (tuple(fig.get_size_inches()), dpi, ax.get_ylim()) == ((6.2, 3.2), 200, (-3, 103))
+        assert imread(tmp_path / name).shape[:2] == (640, 1240)  # 3,2 x 6,2 inci pada 200 dpi
+
+
+def test_figures_naskah_separates_the_curves_without_color_and_leaves_undefined_far_as_a_gap(tmp_path, monkeypatch):
+    from matplotlib.colors import to_hex
+
+    for fig, _ in _run_figures_naskah(tmp_path, monkeypatch).values():
+        car, far = fig.axes[0].lines
+        assert (car.get_linestyle(), car.get_marker(), to_hex(car.get_color())) == ("-", "o", "#1f77b4")  # CAR: garis penuh, lingkaran
+        assert (far.get_linestyle(), far.get_marker(), to_hex(far.get_color())) == ("--", "s", "#d62728")  # FAR: putus-putus, persegi
+        assert car.get_markevery() is not None and far.get_markevery() is not None  # 101 titik tidak dipenuhi penanda
+        assert list(car.get_xdata()) == [0.0, 50.0, 100.0] and list(car.get_ydata()) == [25.0, 75.0, 100.0]  # persen pada kedua sumbu
+        y = far.get_ydata()
+        assert (y[0], y[2]) == (50.0, 12.5) and math.isnan(y[1])  # FAR tak terdefinisi: celah, bukan 0

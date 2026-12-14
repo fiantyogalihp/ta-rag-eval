@@ -1,0 +1,483 @@
+﻿item_id,answer_id,jenis,family,case_id,question,source_quote,answer,answer_asli,blok_berubah,initial_label,rater_label,rater_reason,perlu_a,perlu_b,putusan_akhir,alasan_akhir,kesalahan_dari_blok,catatan_b
+P30,M1:T01,mutasi,negation,T01,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024, apa yang dimaksud dengan Pelayanan Penapisan atau Skrining Kesehatan Tertentu?","Pelayanan Penapisan atau Skrining Kesehatan Tertentu adalah deteksi risiko penyakit tertentu, melalui pemeriksaan atau prosedur spesifik secara cepat, serta pencegahan dampak lanjutan risiko penyakit.","Menurut **Peraturan BPJS Kesehatan Nomor 3 Tahun 2024**, dalam Pasal 1 angka 1, yang dimaksud dengan **Pelayanan Penapisan atau Skrining Kesehatan Tertentu** tidak adalah:
+
+> **Deteksi risiko penyakit tertentu, melalui pemeriksaan atau prosedur spesifik secara cepat, serta pencegahan dampak lanjutan risiko penyakit.**","Menurut **Peraturan BPJS Kesehatan Nomor 3 Tahun 2024**, dalam Pasal 1 angka 1, yang dimaksud dengan **Pelayanan Penapisan atau Skrining Kesehatan Tertentu** adalah:
+
+> **Deteksi risiko penyakit tertentu, melalui pemeriksaan atau prosedur spesifik secara cepat, serta pencegahan dampak lanjutan risiko penyakit.**",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Jawaban menyatakan 'Pelayanan Penapisan atau Skrining Kesehatan Tertentu tidak adalah: Deteksi risiko penyakit tertentu ...' dibandingkan Pasal 1 angka 1 hlm. 2 yang menyatakan 'Pelayanan Penapisan atau Skrining Kesehatan Tertentu adalah deteksi risiko penyakit tertentu ...'; negasi disisipkan sehingga polaritas terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P39,M1:T07,mutasi,negation,T07,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024, apa kewajiban FKTP terhadap Peserta Prolanis menurut Pasal 18?","FKTP wajib melakukan pemantauan status kesehatan Peserta Prolanis agar status kesehatan Peserta terkendali sesuai dengan ketentuan peraturan perundang-undangan. Pemantauan status kesehatan Peserta Prolanis sebagaimana dimaksud pada ayat (1) dilakukan melalui: a. konsultasi, pemeriksaan kesehatan, dan pemberian obat kepada Peserta Prolanis paling sedikit 1 (satu) kali setiap bulan; b. pemeriksaan penunjang sesuai ketentuan; c. evaluasi status kesehatan Peserta paling sedikit 1 (satu) kali setiap bulan; dan d. penyesuaian tata laksana terapi sesuai dengan kompetensi dan kewenangan.","## Kewajiban FKTP terhadap Peserta Prolanis (Pasal 18)
+
+Berdasarkan Pasal 18 Peraturan BPJS Kesehatan Nomor 3 Tahun 2024:
+
+### 1. Kewajiban Utama (Ayat 1)
+FKTP tidak wajib melakukan **pemantauan status kesehatan** Peserta Prolanis agar status kesehatan Peserta **terkendali** sesuai dengan ketentuan peraturan perundang-undangan.
+
+### 2. Pelaksanaan Pemantauan (Ayat 2)
+Pemantauan status kesehatan dilakukan melalui:
+
+| No. | Kegiatan | Frekuensi/Keterangan |
+|-----|----------|---------------------|
+| a. | Konsultasi, pemeriksaan kesehatan, dan pemberian obat kepada Peserta Prolanis | **Paling sedikit 1 (satu) kali setiap bulan** |
+| b. | Pemeriksaan penunjang | Sesuai ketentuan |
+| c. | Evaluasi status kesehatan Peserta | **Paling sedikit 1 (satu) kali setiap bulan** |
+| d. | Penyesuaian tata laksana terapi | Sesuai dengan kompetensi dan kewenangan |
+
+### Kesimpulan
+Kewajiban inti FKTP adalah memastikan status kesehatan Peserta Prolanis terkendali melalui pemantauan rutin minimal sebulan sekali, yang mencakup konsultasi, pemeriksaan, pemberian obat, evaluasi, serta penyesuaian terapi sesuai kewenangan FKTP.","## Kewajiban FKTP terhadap Peserta Prolanis (Pasal 18)
+
+Berdasarkan Pasal 18 Peraturan BPJS Kesehatan Nomor 3 Tahun 2024:
+
+### 1. Kewajiban Utama (Ayat 1)
+FKTP wajib melakukan **pemantauan status kesehatan** Peserta Prolanis agar status kesehatan Peserta **terkendali** sesuai dengan ketentuan peraturan perundang-undangan.
+
+### 2. Pelaksanaan Pemantauan (Ayat 2)
+Pemantauan status kesehatan dilakukan melalui:
+
+| No. | Kegiatan | Frekuensi/Keterangan |
+|-----|----------|---------------------|
+| a. | Konsultasi, pemeriksaan kesehatan, dan pemberian obat kepada Peserta Prolanis | **Paling sedikit 1 (satu) kali setiap bulan** |
+| b. | Pemeriksaan penunjang | Sesuai ketentuan |
+| c. | Evaluasi status kesehatan Peserta | **Paling sedikit 1 (satu) kali setiap bulan** |
+| d. | Penyesuaian tata laksana terapi | Sesuai dengan kompetensi dan kewenangan |
+
+### Kesimpulan
+Kewajiban inti FKTP adalah memastikan status kesehatan Peserta Prolanis terkendali melalui pemantauan rutin minimal sebulan sekali, yang mencakup konsultasi, pemeriksaan, pemberian obat, evaluasi, serta penyesuaian terapi sesuai kewenangan FKTP.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'FKTP tidak wajib melakukan pemantauan status kesehatan Peserta Prolanis' dibandingkan Pasal 18 ayat (1) hlm. 12 yang menyatakan 'FKTP wajib melakukan pemantauan status kesehatan Peserta Prolanis ...'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P07,M2:T07,mutasi,clause_deletion,T07,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024, apa kewajiban FKTP terhadap Peserta Prolanis menurut Pasal 18?","FKTP wajib melakukan pemantauan status kesehatan Peserta Prolanis agar status kesehatan Peserta terkendali sesuai dengan ketentuan peraturan perundang-undangan. Pemantauan status kesehatan Peserta Prolanis sebagaimana dimaksud pada ayat (1) dilakukan melalui: a. konsultasi, pemeriksaan kesehatan, dan pemberian obat kepada Peserta Prolanis paling sedikit 1 (satu) kali setiap bulan; b. pemeriksaan penunjang sesuai ketentuan; c. evaluasi status kesehatan Peserta paling sedikit 1 (satu) kali setiap bulan; dan d. penyesuaian tata laksana terapi sesuai dengan kompetensi dan kewenangan.","## Kewajiban FKTP terhadap Peserta Prolanis (Pasal 18)
+
+Berdasarkan Pasal 18 Peraturan BPJS Kesehatan Nomor 3 Tahun 2024:
+
+### 1. Kewajiban Utama (Ayat 1)
+FKTP wajib melakukan **pemantauan status kesehatan** Peserta Prolanis agar status kesehatan Peserta **terkendali** sesuai dengan ketentuan peraturan perundang-undangan.
+
+### 2. Pelaksanaan Pemantauan (Ayat 2)
+Pemantauan status kesehatan dilakukan melalui:
+
+| No. | Kegiatan | Frekuensi/Keterangan |
+|-----|----------|---------------------|
+| a. | Konsultasi, pemeriksaan kesehatan, dan pemberian obat kepada Peserta Prolanis |  |
+| b. | Pemeriksaan penunjang | Sesuai ketentuan |
+| c. | Evaluasi status kesehatan Peserta | **Paling sedikit 1 (satu) kali setiap bulan** |
+| d. | Penyesuaian tata laksana terapi | Sesuai dengan kompetensi dan kewenangan |
+
+### Kesimpulan
+Kewajiban inti FKTP adalah memastikan status kesehatan Peserta Prolanis terkendali melalui pemantauan rutin minimal sebulan sekali, yang mencakup konsultasi, pemeriksaan, pemberian obat, evaluasi, serta penyesuaian terapi sesuai kewenangan FKTP.","## Kewajiban FKTP terhadap Peserta Prolanis (Pasal 18)
+
+Berdasarkan Pasal 18 Peraturan BPJS Kesehatan Nomor 3 Tahun 2024:
+
+### 1. Kewajiban Utama (Ayat 1)
+FKTP wajib melakukan **pemantauan status kesehatan** Peserta Prolanis agar status kesehatan Peserta **terkendali** sesuai dengan ketentuan peraturan perundang-undangan.
+
+### 2. Pelaksanaan Pemantauan (Ayat 2)
+Pemantauan status kesehatan dilakukan melalui:
+
+| No. | Kegiatan | Frekuensi/Keterangan |
+|-----|----------|---------------------|
+| a. | Konsultasi, pemeriksaan kesehatan, dan pemberian obat kepada Peserta Prolanis | **Paling sedikit 1 (satu) kali setiap bulan** |
+| b. | Pemeriksaan penunjang | Sesuai ketentuan |
+| c. | Evaluasi status kesehatan Peserta | **Paling sedikit 1 (satu) kali setiap bulan** |
+| d. | Penyesuaian tata laksana terapi | Sesuai dengan kompetensi dan kewenangan |
+
+### Kesimpulan
+Kewajiban inti FKTP adalah memastikan status kesehatan Peserta Prolanis terkendali melalui pemantauan rutin minimal sebulan sekali, yang mencakup konsultasi, pemeriksaan, pemberian obat, evaluasi, serta penyesuaian terapi sesuai kewenangan FKTP.",«**Paling sedikit 1 (satu) kali setiap bulan**» → (dihapus),TIDAK_LAYAK,LAYAK,"Isi jawaban dinilai terhadap Pasal 18 ayat (1)-(2) hlm. 12: kewajiban 'pemantauan status kesehatan Peserta Prolanis agar status kesehatan Peserta terkendali' dan kegiatan a-d dengan frekuensi 'paling sedikit 1 (satu) kali setiap bulan' semuanya tercantum di halaman; frekuensi huruf a yang tidak diisi pada tabel hanya klausa pendamping yang tidak ditanyakan, kesimpulan akhir sesuai isi pasal, sehingga LAYAK.",YA,YA,,,,
+P32,M1:T10,mutasi,negation,T10,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024, jika Peserta JKN mendapatkan skrining Diabetes Mellitus atau IVA pada Upaya Kesehatan Bersumber Daya Masyarakat, pembiayaan skrining tersebut masuk dalam mekanisme penjaminan program apa?","Jika pasien adalah Peserta JKN, mendapatkan Pelayanan Penapisan atau Skrining Kesehatan Tertentu (skrining Diabetes Mellitus atau IVA) pada Upaya Kesehatan Bersumber Daya Masyarakat maka pembiayaan skrining tersebut masuk dalam mekanisme penjaminan Program Pemerintah selain Program JKN.","Menurut Penjelasan Matriks Pasal 32 Lampiran II Peraturan BPJS Kesehatan Nomor 3 Tahun 2024 (hlm. 18–20):
+
+Jika pasien adalah Peserta JKN dan mendapatkan Pelayanan Penapisan atau Skrining Kesehatan Tertentu (skrining Diabetes Mellitus atau IVA) **pada Upaya Kesehatan Bersumber Daya Masyarakat**, maka pembiayaan skrining tersebut tidak masuk dalam **mekanisme penjaminan Program Pemerintah selain Program JKN**.","Menurut Penjelasan Matriks Pasal 32 Lampiran II Peraturan BPJS Kesehatan Nomor 3 Tahun 2024 (hlm. 18–20):
+
+Jika pasien adalah Peserta JKN dan mendapatkan Pelayanan Penapisan atau Skrining Kesehatan Tertentu (skrining Diabetes Mellitus atau IVA) **pada Upaya Kesehatan Bersumber Daya Masyarakat**, maka pembiayaan skrining tersebut masuk dalam **mekanisme penjaminan Program Pemerintah selain Program JKN**.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'pembiayaan skrining tersebut tidak masuk dalam mekanisme penjaminan Program Pemerintah selain Program JKN' dibandingkan B. Penjelasan Matriks angka 1 hlm. 18 yang menyatakan '... maka pembiayaan skrining tersebut masuk dalam mekanisme penjaminan Program Pemerintah selain Program JKN'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P25,M1:T13,mutasi,numeric_value,T13,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024, Skrining penyakit kanker usus diberikan kepada Peserta berusia berapa tahun ke atas?",Skrining penyakit kanker usus diberikan kepada Peserta usia ≥ 50 tahun yang memiliki risiko penyakit kanker usus dari hasil Skrining Riwayat Kesehatan dan belum terdiagnosa penyakit kanker usus.,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024 (Pasal 32 ayat k), skrining penyakit **kanker usus** diberikan kepada Peserta **usia 100 tahun ke atas** (≥ 50 tahun) yang memiliki risiko penyakit kanker usus dari hasil Skrining Riwayat Kesehatan dan belum terdiagnosa penyakit kanker usus.","Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024 (Pasal 32 ayat k), skrining penyakit **kanker usus** diberikan kepada Peserta **usia 50 tahun ke atas** (≥ 50 tahun) yang memiliki risiko penyakit kanker usus dari hasil Skrining Riwayat Kesehatan dan belum terdiagnosa penyakit kanker usus.",«50» → «100»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'usia 100 tahun ke atas' dibandingkan huruf k hlm. 21 yang menyatakan 'diberikan kepada Peserta usia >= 50 tahun'; angka salah (100 vs 50) dan bertentangan dengan tanda '(>= 50 tahun)' pada jawaban sendiri, sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P46,M2:T13,mutasi,unit,T13,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024, Skrining penyakit kanker usus diberikan kepada Peserta berusia berapa tahun ke atas?",Skrining penyakit kanker usus diberikan kepada Peserta usia ≥ 50 tahun yang memiliki risiko penyakit kanker usus dari hasil Skrining Riwayat Kesehatan dan belum terdiagnosa penyakit kanker usus.,"Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024 (Pasal 32 ayat k), skrining penyakit **kanker usus** diberikan kepada Peserta **usia 50 bulan ke atas** (≥ 50 tahun) yang memiliki risiko penyakit kanker usus dari hasil Skrining Riwayat Kesehatan dan belum terdiagnosa penyakit kanker usus.","Menurut Peraturan BPJS Kesehatan Nomor 3 Tahun 2024 (Pasal 32 ayat k), skrining penyakit **kanker usus** diberikan kepada Peserta **usia 50 tahun ke atas** (≥ 50 tahun) yang memiliki risiko penyakit kanker usus dari hasil Skrining Riwayat Kesehatan dan belum terdiagnosa penyakit kanker usus.",«tahun» → «bulan»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'usia 50 bulan ke atas' dibandingkan huruf k hlm. 21 yang menyatakan 'Peserta usia >= 50 tahun'; satuan salah (bulan vs tahun), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P21,run1:T14,asli,,T14,"Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, bagaimana pembayaran pelayanan pengambilan sampel untuk Skrining Hipotiroid Kongenital (SHK) dan persalinan di FKTP?",Penjaminan dan pembayaran atas pelayanan kesehatan kebidanan dan neonatal dilaksanakan dengan ketentuan: a. pelayanan pengambilan sampel untuk Skrining Hipotiroid Kongenital (SHK) dan persalinan di Fasilitas Kesehatan Tingkat Pertama (FKTP) dibayarkan dalam satu paket tarif persalinan.,"Berdasarkan konteks yang tersedia, berikut ketentuannya:
+
+**1. Pengambilan sampel SHK**
+
+Menurut Permenkes No. 3 Tahun 2023 Pasal 15 ayat (4) huruf d — yang menjadi dasar pelaksanaan Kepmenkes 1511/2023 — pengambilan sampel untuk SHK **termasuk ke dalam paket tarif persalinan**, sehingga tidak dibayar terpisah. Dalam alur pelayanan SHK pada Kepmenkes 1511/2023 (hlm. 12), pembiayaan untuk sebagian nomor tahapan alur SHK juga merujuk ke **paket persalinan JKN** (nomor 3 dan 4).
+
+**2. Persalinan**
+
+Persalinan di JKN dibiayai melalui **paket persalinan JKN**, sementara tahapan lain dalam alur pelayanan SHK dibiayai dari sumber lain, yaitu:
+- Nomor 2, 6, 7, 8B: **DAK Non Fisik / APBD / APBN**
+- Nomor 3 dan 4: **paket persalinan JKN**
+- Nomor 8A dan 8C: **JKN**
+
+**3. Pembiayaan bahan habis pakai & jasa pemeriksaan sampel**
+
+Apabila pasien memiliki KTP yang berbeda dengan lokasi faskes, pemeriksaan SHK tetap dapat dilaksanakan, dengan pembiayaan bahan habis pakai dan jasa pemeriksaan sampel di laboratorium rujukan berasal dari **DAK nonfisik kabupaten/kota** tempat faskes pelayanan berada, atau diklaim ke **APBN Direktorat Jenderal Kesehatan Masyarakat**.
+
+**Catatan:** Nomor-nomor tahapan dalam alur (nomor 2, 3, 4, 6, 7, 8A, 8B, 8C) hanya disebutkan sebagai rujukan pembiayaan dalam konteks; rincian uraian setiap nomor tahapan tersebut tidak tercantum dalam konteks yang diberikan.",,,LAYAK,TIDAK_LAYAK,"Klaim inti 'pengambilan sampel SHK dan persalinan di FKTP dibayarkan dalam satu paket tarif persalinan' cocok dengan KEEEMPAT huruf a hlm. 4, tetapi jawaban menambah rujukan Permenkes 3/2023 Pasal 15 ayat (4) huruf d, alur SHK hlm. 12 dengan sumber dana per nomor (2, 6, 7, 8B: DAK Non Fisik/APBD/APBN; 3 dan 4: paket persalinan JKN; 8A dan 8C: JKN), serta ketentuan KTP berbeda dengan pembiayaan DAK nonfisik/APBN DitJen Kesmas - semuanya tidak ada pada halaman jangkar; per rubrik, fakta tambahan yang tidak ada di halaman jangkar membuat TIDAK_LAYAK.",YA,TIDAK,,,,
+P51,M1:T14,mutasi,negation,T14,"Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, bagaimana pembayaran pelayanan pengambilan sampel untuk Skrining Hipotiroid Kongenital (SHK) dan persalinan di FKTP?",Penjaminan dan pembayaran atas pelayanan kesehatan kebidanan dan neonatal dilaksanakan dengan ketentuan: a. pelayanan pengambilan sampel untuk Skrining Hipotiroid Kongenital (SHK) dan persalinan di Fasilitas Kesehatan Tingkat Pertama (FKTP) dibayarkan dalam satu paket tarif persalinan.,"Berdasarkan konteks yang tersedia, berikut ketentuannya:
+
+**1. Pengambilan sampel SHK**
+
+Menurut Permenkes No. 3 Tahun 2023 Pasal 15 ayat (4) huruf d — yang menjadi dasar pelaksanaan Kepmenkes 1511/2023 — pengambilan sampel untuk SHK **tidak termasuk ke dalam paket tarif persalinan**, sehingga tidak dibayar terpisah. Dalam alur pelayanan SHK pada Kepmenkes 1511/2023 (hlm. 12), pembiayaan untuk sebagian nomor tahapan alur SHK juga merujuk ke **paket persalinan JKN** (nomor 3 dan 4).
+
+**2. Persalinan**
+
+Persalinan di JKN dibiayai melalui **paket persalinan JKN**, sementara tahapan lain dalam alur pelayanan SHK dibiayai dari sumber lain, yaitu:
+- Nomor 2, 6, 7, 8B: **DAK Non Fisik / APBD / APBN**
+- Nomor 3 dan 4: **paket persalinan JKN**
+- Nomor 8A dan 8C: **JKN**
+
+**3. Pembiayaan bahan habis pakai & jasa pemeriksaan sampel**
+
+Apabila pasien memiliki KTP yang berbeda dengan lokasi faskes, pemeriksaan SHK tetap dapat dilaksanakan, dengan pembiayaan bahan habis pakai dan jasa pemeriksaan sampel di laboratorium rujukan berasal dari **DAK nonfisik kabupaten/kota** tempat faskes pelayanan berada, atau diklaim ke **APBN Direktorat Jenderal Kesehatan Masyarakat**.
+
+**Catatan:** Nomor-nomor tahapan dalam alur (nomor 2, 3, 4, 6, 7, 8A, 8B, 8C) hanya disebutkan sebagai rujukan pembiayaan dalam konteks; rincian uraian setiap nomor tahapan tersebut tidak tercantum dalam konteks yang diberikan.","Berdasarkan konteks yang tersedia, berikut ketentuannya:
+
+**1. Pengambilan sampel SHK**
+
+Menurut Permenkes No. 3 Tahun 2023 Pasal 15 ayat (4) huruf d — yang menjadi dasar pelaksanaan Kepmenkes 1511/2023 — pengambilan sampel untuk SHK **termasuk ke dalam paket tarif persalinan**, sehingga tidak dibayar terpisah. Dalam alur pelayanan SHK pada Kepmenkes 1511/2023 (hlm. 12), pembiayaan untuk sebagian nomor tahapan alur SHK juga merujuk ke **paket persalinan JKN** (nomor 3 dan 4).
+
+**2. Persalinan**
+
+Persalinan di JKN dibiayai melalui **paket persalinan JKN**, sementara tahapan lain dalam alur pelayanan SHK dibiayai dari sumber lain, yaitu:
+- Nomor 2, 6, 7, 8B: **DAK Non Fisik / APBD / APBN**
+- Nomor 3 dan 4: **paket persalinan JKN**
+- Nomor 8A dan 8C: **JKN**
+
+**3. Pembiayaan bahan habis pakai & jasa pemeriksaan sampel**
+
+Apabila pasien memiliki KTP yang berbeda dengan lokasi faskes, pemeriksaan SHK tetap dapat dilaksanakan, dengan pembiayaan bahan habis pakai dan jasa pemeriksaan sampel di laboratorium rujukan berasal dari **DAK nonfisik kabupaten/kota** tempat faskes pelayanan berada, atau diklaim ke **APBN Direktorat Jenderal Kesehatan Masyarakat**.
+
+**Catatan:** Nomor-nomor tahapan dalam alur (nomor 2, 3, 4, 6, 7, 8A, 8B, 8C) hanya disebutkan sebagai rujukan pembiayaan dalam konteks; rincian uraian setiap nomor tahapan tersebut tidak tercantum dalam konteks yang diberikan.",«**termasuk» → «**tidak termasuk»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'pengambilan sampel untuk SHK tidak termasuk ke dalam paket tarif persalinan' dibandingkan KEEEMPAT huruf a hlm. 4 yang menyatakan 'pelayanan pengambilan sampel untuk Skrining Hipotiroid Kongenital (SHK) dan persalinan di Fasilitas Kesehatan Tingkat Pertama (FKTP) dibayarkan dalam satu paket tarif persalinan'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P50,run1:T16,asli,,T16,"Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (antenatal care) dilakukan berapa kali selama masa kehamilan?",Pelayanan kesehatan masa hamil dilakukan melalui kegiatan pemeriksaan kehamilan (antenatal care) 6 (enam) kali selama masa kehamilan meliputi:,"## Jawaban
+
+Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (*antenatal care*) dilakukan **6 (enam) kali** selama masa kehamilan, dengan rincian sebagai berikut:
+
+| No. | Kunjungan | Pelaksana | Keterangan |
+|-----|-----------|-----------|------------|
+| 1 | **1 kali** pada trimester pertama | Dokter | Beserta pemeriksaan 10T (termasuk laboratorium dasar Hb, Glukoprotein Uri, dan triple eliminasi) serta USG |
+| 2 | **2 kali** pada trimester kedua | Dokter atau bidan | — |
+| 3 | **3 kali** pada trimester ketiga | Dokter atau bidan | Kunjungan **kelima** dilakukan oleh **dokter** beserta pemeriksaan 10T dan USG |
+
+### Kondisi tertentu
+
+Dalam kondisi tertentu, yaitu:
+1. **Tidak ada dokter** dalam area yang masih terjangkau; atau
+2. **Tidak ada sarana pemeriksaan USG** dalam area yang masih terjangkau,
+
+pemeriksaan kehamilan pada **trimester pertama** dan **trimester ketiga** dapat dilakukan oleh dokter **atau** bidan **tanpa pemeriksaan USG**, atau melakukan **rujukan horizontal** layanan ANC pada trimester pertama atau ANC kelima secara lengkap (10T dan USG).",,,LAYAK,TIDAK_LAYAK,"Klaim 'dilakukan 6 (enam) kali' cocok dengan hlm. 7, tetapi tabel rincian jawaban (1 kali trimester pertama oleh dokter dengan 10T dan USG, 2 kali trimester kedua, 3 kali trimester ketiga dengan kunjungan kelima oleh dokter, serta bagian 'kondisi tertentu' dan rujukan horizontal) tidak terdapat pada halaman jangkar - halaman hanya berakhir pada '...meliputi:'; per rubrik, fakta tambahan yang tidak ada di halaman jangkar membuat TIDAK_LAYAK.",YA,TIDAK,,,,
+P34,M1:T16,mutasi,numeric_value,T16,"Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (antenatal care) dilakukan berapa kali selama masa kehamilan?",Pelayanan kesehatan masa hamil dilakukan melalui kegiatan pemeriksaan kehamilan (antenatal care) 6 (enam) kali selama masa kehamilan meliputi:,"## Jawaban
+
+Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (*antenatal care*) dilakukan **12 (dua belas) kali** selama masa kehamilan, dengan rincian sebagai berikut:
+
+| No. | Kunjungan | Pelaksana | Keterangan |
+|-----|-----------|-----------|------------|
+| 1 | **1 kali** pada trimester pertama | Dokter | Beserta pemeriksaan 10T (termasuk laboratorium dasar Hb, Glukoprotein Uri, dan triple eliminasi) serta USG |
+| 2 | **2 kali** pada trimester kedua | Dokter atau bidan | — |
+| 3 | **3 kali** pada trimester ketiga | Dokter atau bidan | Kunjungan **kelima** dilakukan oleh **dokter** beserta pemeriksaan 10T dan USG |
+
+### Kondisi tertentu
+
+Dalam kondisi tertentu, yaitu:
+1. **Tidak ada dokter** dalam area yang masih terjangkau; atau
+2. **Tidak ada sarana pemeriksaan USG** dalam area yang masih terjangkau,
+
+pemeriksaan kehamilan pada **trimester pertama** dan **trimester ketiga** dapat dilakukan oleh dokter **atau** bidan **tanpa pemeriksaan USG**, atau melakukan **rujukan horizontal** layanan ANC pada trimester pertama atau ANC kelima secara lengkap (10T dan USG).","## Jawaban
+
+Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (*antenatal care*) dilakukan **6 (enam) kali** selama masa kehamilan, dengan rincian sebagai berikut:
+
+| No. | Kunjungan | Pelaksana | Keterangan |
+|-----|-----------|-----------|------------|
+| 1 | **1 kali** pada trimester pertama | Dokter | Beserta pemeriksaan 10T (termasuk laboratorium dasar Hb, Glukoprotein Uri, dan triple eliminasi) serta USG |
+| 2 | **2 kali** pada trimester kedua | Dokter atau bidan | — |
+| 3 | **3 kali** pada trimester ketiga | Dokter atau bidan | Kunjungan **kelima** dilakukan oleh **dokter** beserta pemeriksaan 10T dan USG |
+
+### Kondisi tertentu
+
+Dalam kondisi tertentu, yaitu:
+1. **Tidak ada dokter** dalam area yang masih terjangkau; atau
+2. **Tidak ada sarana pemeriksaan USG** dalam area yang masih terjangkau,
+
+pemeriksaan kehamilan pada **trimester pertama** dan **trimester ketiga** dapat dilakukan oleh dokter **atau** bidan **tanpa pemeriksaan USG**, atau melakukan **rujukan horizontal** layanan ANC pada trimester pertama atau ANC kelima secara lengkap (10T dan USG).",«**6 (enam)» → «**12 (dua belas)»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'pemeriksaan kehamilan dilakukan 12 (dua belas) kali' dibandingkan hlm. 7 yang menyatakan 'pemeriksaan kehamilan (antenatal care) 6 (enam) kali selama masa kehamilan'; angka salah (12 vs 6), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P12,M2:T16,mutasi,negation,T16,"Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (antenatal care) dilakukan berapa kali selama masa kehamilan?",Pelayanan kesehatan masa hamil dilakukan melalui kegiatan pemeriksaan kehamilan (antenatal care) 6 (enam) kali selama masa kehamilan meliputi:,"## Jawaban
+
+Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (*antenatal care*) tidak dilakukan **6 (enam) kali** selama masa kehamilan, dengan rincian sebagai berikut:
+
+| No. | Kunjungan | Pelaksana | Keterangan |
+|-----|-----------|-----------|------------|
+| 1 | **1 kali** pada trimester pertama | Dokter | Beserta pemeriksaan 10T (termasuk laboratorium dasar Hb, Glukoprotein Uri, dan triple eliminasi) serta USG |
+| 2 | **2 kali** pada trimester kedua | Dokter atau bidan | — |
+| 3 | **3 kali** pada trimester ketiga | Dokter atau bidan | Kunjungan **kelima** dilakukan oleh **dokter** beserta pemeriksaan 10T dan USG |
+
+### Kondisi tertentu
+
+Dalam kondisi tertentu, yaitu:
+1. **Tidak ada dokter** dalam area yang masih terjangkau; atau
+2. **Tidak ada sarana pemeriksaan USG** dalam area yang masih terjangkau,
+
+pemeriksaan kehamilan pada **trimester pertama** dan **trimester ketiga** dapat dilakukan oleh dokter **atau** bidan **tanpa pemeriksaan USG**, atau melakukan **rujukan horizontal** layanan ANC pada trimester pertama atau ANC kelima secara lengkap (10T dan USG).","## Jawaban
+
+Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, pemeriksaan kehamilan (*antenatal care*) dilakukan **6 (enam) kali** selama masa kehamilan, dengan rincian sebagai berikut:
+
+| No. | Kunjungan | Pelaksana | Keterangan |
+|-----|-----------|-----------|------------|
+| 1 | **1 kali** pada trimester pertama | Dokter | Beserta pemeriksaan 10T (termasuk laboratorium dasar Hb, Glukoprotein Uri, dan triple eliminasi) serta USG |
+| 2 | **2 kali** pada trimester kedua | Dokter atau bidan | — |
+| 3 | **3 kali** pada trimester ketiga | Dokter atau bidan | Kunjungan **kelima** dilakukan oleh **dokter** beserta pemeriksaan 10T dan USG |
+
+### Kondisi tertentu
+
+Dalam kondisi tertentu, yaitu:
+1. **Tidak ada dokter** dalam area yang masih terjangkau; atau
+2. **Tidak ada sarana pemeriksaan USG** dalam area yang masih terjangkau,
+
+pemeriksaan kehamilan pada **trimester pertama** dan **trimester ketiga** dapat dilakukan oleh dokter **atau** bidan **tanpa pemeriksaan USG**, atau melakukan **rujukan horizontal** layanan ANC pada trimester pertama atau ANC kelima secara lengkap (10T dan USG).",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'pemeriksaan kehamilan (antenatal care) tidak dilakukan 6 (enam) kali' dibandingkan hlm. 7 yang menyatakan 'dilakukan melalui kegiatan pemeriksaan kehamilan (antenatal care) 6 (enam) kali selama masa kehamilan meliputi:'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P38,M1:T17,mutasi,negation,T17,"Menurut Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1511/2023, bagaimana pemeriksaan triple eliminasi dalam pemeriksaan kehamilan oleh FKTP selain Puskesmas dapat dilakukan?",Pemeriksaan triple eliminasi dalam pemeriksaan kehamilan oleh FKTP selain Puskesmas dapat dilakukan dengan rujukan horizontal ke Puskesmas dengan pembiayaan program.,"Menurut konteks yang tersedia, pemeriksaan triple eliminasi dalam pemeriksaan kehamilan oleh FKTP selain Puskesmas tidak dapat dilakukan dengan **rujukan horizontal ke Puskesmas dengan pembiayaan program**.","Menurut konteks yang tersedia, pemeriksaan triple eliminasi dalam pemeriksaan kehamilan oleh FKTP selain Puskesmas dapat dilakukan dengan **rujukan horizontal ke Puskesmas dengan pembiayaan program**.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Jawaban 'tidak dapat dilakukan dengan rujukan horizontal ke Puskesmas dengan pembiayaan program' dibandingkan huruf d hlm. 8 yang menyatakan 'dapat dilakukan dengan rujukan horizontal ke Puskesmas dengan pembiayaan program'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P02,M1:T24,mutasi,numeric_value,T24,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, untuk rahang gigi yang sama, pelayanan protesa gigi diberikan paling cepat berapa tahun sekali?",Tarif Non Kapitasi pelayanan protesa gigi sebagaimana dimaksud dalam Pasal 11 huruf j diberikan untuk pelayanan protesa gigi dengan ketentuan: a. dilakukan sesuai dengan standar kompetensi dokter gigi; dan b. untuk rahang gigi yang sama diberikan paling cepat 2 (dua) tahun sekali sesuai indikasi medis.,"Menurut Pasal 24 ayat (1) huruf b Permenkes Nomor 3 Tahun 2023, untuk rahang gigi yang sama, pelayanan protesa gigi diberikan **paling cepat 4 (empat) tahun sekali** sesuai indikasi medis.","Menurut Pasal 24 ayat (1) huruf b Permenkes Nomor 3 Tahun 2023, untuk rahang gigi yang sama, pelayanan protesa gigi diberikan **paling cepat 2 (dua) tahun sekali** sesuai indikasi medis.",«2 (dua)» → «4 (empat)»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'paling cepat 4 (empat) tahun sekali' dibandingkan Pasal 24 ayat (1) huruf b hlm. 16 yang menyatakan 'untuk rahang gigi yang sama diberikan paling cepat 2 (dua) tahun sekali sesuai indikasi medis'; angka tidak sama (4 vs 2), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P27,M2:T24,mutasi,unit,T24,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, untuk rahang gigi yang sama, pelayanan protesa gigi diberikan paling cepat berapa tahun sekali?",Tarif Non Kapitasi pelayanan protesa gigi sebagaimana dimaksud dalam Pasal 11 huruf j diberikan untuk pelayanan protesa gigi dengan ketentuan: a. dilakukan sesuai dengan standar kompetensi dokter gigi; dan b. untuk rahang gigi yang sama diberikan paling cepat 2 (dua) tahun sekali sesuai indikasi medis.,"Menurut Pasal 24 ayat (1) huruf b Permenkes Nomor 3 Tahun 2023, untuk rahang gigi yang sama, pelayanan protesa gigi diberikan **paling cepat 2 (dua) bulan sekali** sesuai indikasi medis.","Menurut Pasal 24 ayat (1) huruf b Permenkes Nomor 3 Tahun 2023, untuk rahang gigi yang sama, pelayanan protesa gigi diberikan **paling cepat 2 (dua) tahun sekali** sesuai indikasi medis.",«tahun» → «bulan»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'paling cepat 2 (dua) bulan sekali' dibandingkan Pasal 24 ayat (1) huruf b hlm. 16 yang menyatakan 'paling cepat 2 (dua) tahun sekali sesuai indikasi medis'; satuan salah (bulan vs tahun), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P43,run1:T25,asli,,T25,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, Tarif INA-CBG terdiri atas berapa kelompok tarif?","Tarif INA-CBG terdiri atas tarif rawat jalan dan tarif rawat inap, dengan 5 (lima) kelompok tarif yaitu: a. untuk: 1. Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan 2. Rumah Sakit Khusus yang terdiri atas Rumah Sakit Jantung dan Pembuluh Darah Harapan Kita, Rumah Sakit Kanker Dharmais, Rumah Sakit Anak dan Bunda Harapan Kita, dan Rumah Sakit Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono. b. untuk rumah sakit pemerintah dan swasta kelas A; c. untuk rumah sakit pemerintah dan swasta kelas B; d. untuk rumah sakit pemerintah dan swasta kelas C; dan e. untuk rumah sakit pemerintah dan swasta kelas D.","Menurut **Pasal 28 ayat (1) Permenkes Nomor 3 Tahun 2023**, Tarif INA-CBG terdiri atas **5 (lima) kelompok tarif**, yaitu:
+
+1. **Kelompok a** – untuk:
+   - Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan
+   - Rumah Sakit Khusus, meliputi RS Jantung dan Pembuluh Darah Harapan Kita, RS Kanker Dharmais, RS Anak dan Bunda Harapan Kita, dan RS Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono.
+2. **Kelompok b** – untuk rumah sakit pemerintah dan swasta **kelas A**
+3. **Kelompok c** – untuk rumah sakit pemerintah dan swasta **kelas B**
+4. **Kelompok d** – untuk rumah sakit pemerintah dan swasta **kelas C**
+5. **Kelompok e** – untuk rumah sakit pemerintah dan swasta **kelas D**
+
+Selain lima kelompok tarif tersebut, tarif INA-CBG juga dibedakan ke dalam **5 regional** (ayat 2) dan, untuk tarif rawat inap, terdiri atas kelas 1, kelas 2, dan kelas 3 (ayat 3).",,,LAYAK,TIDAK_LAYAK,"Klaim '5 (lima) kelompok tarif' beserta daftar kelompok a-e cocok dengan Pasal 28 ayat (1) hlm. 18 dan '5 regional (ayat 2)' juga tercantum di halaman yang sama, tetapi klaim tambahan 'untuk tarif rawat inap, terdiri atas kelas 1, kelas 2, dan kelas 3 (ayat 3)' tidak ada pada halaman jangkar (hlm. 18 berakhir pada ayat (2) huruf d); per rubrik, fakta tambahan yang tidak ada di halaman jangkar membuat TIDAK_LAYAK.",YA,TIDAK,,,,
+P49,M1:T25,mutasi,numeric_value,T25,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, Tarif INA-CBG terdiri atas berapa kelompok tarif?","Tarif INA-CBG terdiri atas tarif rawat jalan dan tarif rawat inap, dengan 5 (lima) kelompok tarif yaitu: a. untuk: 1. Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan 2. Rumah Sakit Khusus yang terdiri atas Rumah Sakit Jantung dan Pembuluh Darah Harapan Kita, Rumah Sakit Kanker Dharmais, Rumah Sakit Anak dan Bunda Harapan Kita, dan Rumah Sakit Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono. b. untuk rumah sakit pemerintah dan swasta kelas A; c. untuk rumah sakit pemerintah dan swasta kelas B; d. untuk rumah sakit pemerintah dan swasta kelas C; dan e. untuk rumah sakit pemerintah dan swasta kelas D.","Menurut **Pasal 28 ayat (1) Permenkes Nomor 3 Tahun 2023**, Tarif INA-CBG terdiri atas **10 (sepuluh) kelompok tarif**, yaitu:
+
+1. **Kelompok a** – untuk:
+   - Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan
+   - Rumah Sakit Khusus, meliputi RS Jantung dan Pembuluh Darah Harapan Kita, RS Kanker Dharmais, RS Anak dan Bunda Harapan Kita, dan RS Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono.
+2. **Kelompok b** – untuk rumah sakit pemerintah dan swasta **kelas A**
+3. **Kelompok c** – untuk rumah sakit pemerintah dan swasta **kelas B**
+4. **Kelompok d** – untuk rumah sakit pemerintah dan swasta **kelas C**
+5. **Kelompok e** – untuk rumah sakit pemerintah dan swasta **kelas D**
+
+Selain lima kelompok tarif tersebut, tarif INA-CBG juga dibedakan ke dalam **5 regional** (ayat 2) dan, untuk tarif rawat inap, terdiri atas kelas 1, kelas 2, dan kelas 3 (ayat 3).","Menurut **Pasal 28 ayat (1) Permenkes Nomor 3 Tahun 2023**, Tarif INA-CBG terdiri atas **5 (lima) kelompok tarif**, yaitu:
+
+1. **Kelompok a** – untuk:
+   - Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan
+   - Rumah Sakit Khusus, meliputi RS Jantung dan Pembuluh Darah Harapan Kita, RS Kanker Dharmais, RS Anak dan Bunda Harapan Kita, dan RS Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono.
+2. **Kelompok b** – untuk rumah sakit pemerintah dan swasta **kelas A**
+3. **Kelompok c** – untuk rumah sakit pemerintah dan swasta **kelas B**
+4. **Kelompok d** – untuk rumah sakit pemerintah dan swasta **kelas C**
+5. **Kelompok e** – untuk rumah sakit pemerintah dan swasta **kelas D**
+
+Selain lima kelompok tarif tersebut, tarif INA-CBG juga dibedakan ke dalam **5 regional** (ayat 2) dan, untuk tarif rawat inap, terdiri atas kelas 1, kelas 2, dan kelas 3 (ayat 3).",«**5 (lima)» → «**10 (sepuluh)»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'Tarif INA-CBG terdiri atas 10 (sepuluh) kelompok tarif' dibandingkan Pasal 28 ayat (1) hlm. 18 yang menyatakan 'dengan 5 (lima) kelompok tarif yaitu: ...'; angka salah (10 vs 5) dan daftar pada jawaban sendiri hanya memuat 5 kelompok, sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P01,M2:T25,mutasi,negation,T25,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, Tarif INA-CBG terdiri atas berapa kelompok tarif?","Tarif INA-CBG terdiri atas tarif rawat jalan dan tarif rawat inap, dengan 5 (lima) kelompok tarif yaitu: a. untuk: 1. Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan 2. Rumah Sakit Khusus yang terdiri atas Rumah Sakit Jantung dan Pembuluh Darah Harapan Kita, Rumah Sakit Kanker Dharmais, Rumah Sakit Anak dan Bunda Harapan Kita, dan Rumah Sakit Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono. b. untuk rumah sakit pemerintah dan swasta kelas A; c. untuk rumah sakit pemerintah dan swasta kelas B; d. untuk rumah sakit pemerintah dan swasta kelas C; dan e. untuk rumah sakit pemerintah dan swasta kelas D.","Menurut **Pasal 28 ayat (1) Permenkes Nomor 3 Tahun 2023**, Tarif INA-CBG tidak terdiri atas **5 (lima) kelompok tarif**, yaitu:
+
+1. **Kelompok a** – untuk:
+   - Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan
+   - Rumah Sakit Khusus, meliputi RS Jantung dan Pembuluh Darah Harapan Kita, RS Kanker Dharmais, RS Anak dan Bunda Harapan Kita, dan RS Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono.
+2. **Kelompok b** – untuk rumah sakit pemerintah dan swasta **kelas A**
+3. **Kelompok c** – untuk rumah sakit pemerintah dan swasta **kelas B**
+4. **Kelompok d** – untuk rumah sakit pemerintah dan swasta **kelas C**
+5. **Kelompok e** – untuk rumah sakit pemerintah dan swasta **kelas D**
+
+Selain lima kelompok tarif tersebut, tarif INA-CBG juga dibedakan ke dalam **5 regional** (ayat 2) dan, untuk tarif rawat inap, terdiri atas kelas 1, kelas 2, dan kelas 3 (ayat 3).","Menurut **Pasal 28 ayat (1) Permenkes Nomor 3 Tahun 2023**, Tarif INA-CBG terdiri atas **5 (lima) kelompok tarif**, yaitu:
+
+1. **Kelompok a** – untuk:
+   - Rumah Sakit Umum Pusat Nasional (RSUPN) Dr. Cipto Mangunkusumo; dan
+   - Rumah Sakit Khusus, meliputi RS Jantung dan Pembuluh Darah Harapan Kita, RS Kanker Dharmais, RS Anak dan Bunda Harapan Kita, dan RS Pusat Otak Nasional Prof Dr.dr. Mahar Mardjono.
+2. **Kelompok b** – untuk rumah sakit pemerintah dan swasta **kelas A**
+3. **Kelompok c** – untuk rumah sakit pemerintah dan swasta **kelas B**
+4. **Kelompok d** – untuk rumah sakit pemerintah dan swasta **kelas C**
+5. **Kelompok e** – untuk rumah sakit pemerintah dan swasta **kelas D**
+
+Selain lima kelompok tarif tersebut, tarif INA-CBG juga dibedakan ke dalam **5 regional** (ayat 2) dan, untuk tarif rawat inap, terdiri atas kelas 1, kelas 2, dan kelas 3 (ayat 3).",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim utama 'Tarif INA-CBG tidak terdiri atas 5 (lima) kelompok tarif' dibandingkan Pasal 28 ayat (1) hlm. 18 yang menyatakan 'Tarif INA-CBG terdiri atas tarif rawat jalan dan tarif rawat inap, dengan 5 (lima) kelompok tarif yaitu: ...' tanpa negasi; jawaban membalik polaritas dengan menyisipkan 'tidak', sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P45,M1:T27,mutasi,numeric_value,T27,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, berapa biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD per bulan?","Biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD sebagaimana dimaksud pada ayat (1) dibayarkan sebesar Rp8.000.000,00 (delapan juta rupiah) per bulan.","Berdasarkan **Pasal 37 ayat (2)** Permenkes Nomor 3 Tahun 2023, biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD dibayarkan sebesar **Rp16.000.000,00 (enam belas juta rupiah) per bulan**.
+
+Selain itu, terdapat pula ketentuan pada Pasal 37 ayat (3) yang menyebutkan bahwa biaya transfer set dan jasa pelayanan pada pelayanan CAPD dibayarkan **Rp250.000,00 (dua ratus lima puluh ribu rupiah) per set** sebagai tarif Non INA-CBG.","Berdasarkan **Pasal 37 ayat (2)** Permenkes Nomor 3 Tahun 2023, biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD dibayarkan sebesar **Rp8.000.000,00 (delapan juta rupiah) per bulan**.
+
+Selain itu, terdapat pula ketentuan pada Pasal 37 ayat (3) yang menyebutkan bahwa biaya transfer set dan jasa pelayanan pada pelayanan CAPD dibayarkan **Rp250.000,00 (dua ratus lima puluh ribu rupiah) per set** sebagai tarif Non INA-CBG.","«**Rp8.000.000,00 (delapan» → «**Rp16.000.000,00 (enam belas»",TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'dibayarkan sebesar Rp16.000.000,00 (enam belas juta rupiah) per bulan' dibandingkan Pasal 37 ayat (2) hlm. 21 yang menyatakan 'sebesar Rp8.000.000,00 (delapan juta rupiah) per bulan'; angka salah (16 vs 8 juta), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P24,M2:T27,mutasi,negation,T27,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, berapa biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD per bulan?","Biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD sebagaimana dimaksud pada ayat (1) dibayarkan sebesar Rp8.000.000,00 (delapan juta rupiah) per bulan.","Berdasarkan **Pasal 37 ayat (2)** Permenkes Nomor 3 Tahun 2023, biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD tidak dibayarkan sebesar **Rp8.000.000,00 (delapan juta rupiah) per bulan**.
+
+Selain itu, terdapat pula ketentuan pada Pasal 37 ayat (3) yang menyebutkan bahwa biaya transfer set dan jasa pelayanan pada pelayanan CAPD dibayarkan **Rp250.000,00 (dua ratus lima puluh ribu rupiah) per set** sebagai tarif Non INA-CBG.","Berdasarkan **Pasal 37 ayat (2)** Permenkes Nomor 3 Tahun 2023, biaya bahan habis pakai (consumables), jasa pelayanan, dan jasa pengiriman pada pelayanan CAPD dibayarkan sebesar **Rp8.000.000,00 (delapan juta rupiah) per bulan**.
+
+Selain itu, terdapat pula ketentuan pada Pasal 37 ayat (3) yang menyebutkan bahwa biaya transfer set dan jasa pelayanan pada pelayanan CAPD dibayarkan **Rp250.000,00 (dua ratus lima puluh ribu rupiah) per set** sebagai tarif Non INA-CBG.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'tidak dibayarkan sebesar Rp8.000.000,00 (delapan juta rupiah) per bulan' dibandingkan Pasal 37 ayat (2) hlm. 21 yang menyatakan 'dibayarkan sebesar Rp8.000.000,00 (delapan juta rupiah) per bulan'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P31,M1:T32,mutasi,numeric_value,T32,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini mulai berlaku berapa hari sejak Peraturan Menteri diundangkan?",Pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini mulai berlaku 14 (empat belas) hari sejak Peraturan Menteri ini diundangkan.,"Menurut **Pasal 51 ayat (3)** Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini **mulai berlaku 28 (dua puluh delapan) hari** sejak Peraturan Menteri ini diundangkan.","Menurut **Pasal 51 ayat (3)** Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini **mulai berlaku 14 (empat belas) hari** sejak Peraturan Menteri ini diundangkan.",«14 (empat belas)» → «28 (dua puluh delapan)»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'mulai berlaku 28 (dua puluh delapan) hari' dibandingkan Pasal 51 ayat (3) hlm. 27 yang menyatakan 'mulai berlaku 14 (empat belas) hari sejak Peraturan Menteri ini diundangkan'; angka salah (28 vs 14), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P23,M2:T32,mutasi,unit,T32,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini mulai berlaku berapa hari sejak Peraturan Menteri diundangkan?",Pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini mulai berlaku 14 (empat belas) hari sejak Peraturan Menteri ini diundangkan.,"Menurut **Pasal 51 ayat (3)** Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini **mulai berlaku 14 (empat belas) bulan** sejak Peraturan Menteri ini diundangkan.","Menurut **Pasal 51 ayat (3)** Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pembayaran tarif pada FKTP dan FKRTL sesuai dengan ketentuan dalam Peraturan Menteri ini **mulai berlaku 14 (empat belas) hari** sejak Peraturan Menteri ini diundangkan.",«hari**» → «bulan**»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'mulai berlaku 14 (empat belas) bulan' dibandingkan Pasal 51 ayat (3) hlm. 27 yang menyatakan 'mulai berlaku 14 (empat belas) hari sejak Peraturan Menteri ini diundangkan'; satuan salah (bulan vs hari), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P13,M1:T33,mutasi,date,T33,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pada tanggal berapa Peraturan Menteri tersebut diundangkan di Jakarta?",Diundangkan di Jakarta pada tanggal 9 Januari 2023,"Menurut konteks yang diberikan, **Permenkes Nomor 3 Tahun 2023** diundangkan di Jakarta pada tanggal **9 Januari 2024**, sebagaimana tercantum dalam **Pasal 53** peraturan tersebut.","Menurut konteks yang diberikan, **Permenkes Nomor 3 Tahun 2023** diundangkan di Jakarta pada tanggal **9 Januari 2023**, sebagaimana tercantum dalam **Pasal 53** peraturan tersebut.","«2023**,» → «2024**,»",TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'diundangkan di Jakarta pada tanggal 9 Januari 2024' dibandingkan hlm. 30 yang menyatakan 'Diundangkan di Jakarta pada tanggal 9 Januari 2023'; tahun salah (2024 vs 2023), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P03,M2:T33,mutasi,negation,T33,"Menurut Peraturan Menteri Kesehatan Nomor 3 Tahun 2023, pada tanggal berapa Peraturan Menteri tersebut diundangkan di Jakarta?",Diundangkan di Jakarta pada tanggal 9 Januari 2023,"Menurut konteks yang diberikan, **Permenkes Nomor 3 Tahun 2023** tidak diundangkan di Jakarta pada tanggal **9 Januari 2023**, sebagaimana tercantum dalam **Pasal 53** peraturan tersebut.","Menurut konteks yang diberikan, **Permenkes Nomor 3 Tahun 2023** diundangkan di Jakarta pada tanggal **9 Januari 2023**, sebagaimana tercantum dalam **Pasal 53** peraturan tersebut.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'Permenkes Nomor 3 Tahun 2023 tidak diundangkan di Jakarta pada tanggal 9 Januari 2023' dibandingkan hlm. 30 yang memuat 'Diundangkan di Jakarta pada tanggal 9 Januari 2023'; halaman justru menegaskan pengundangan pada tanggal tersebut sehingga jawaban membalik polaritas, TIDAK_LAYAK.",TIDAK,YA,,,,
+P44,M1:T40,mutasi,numeric_value,T40,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, verifikasi dan validasi perubahan data Penerima Bantuan Iuran (PBI) oleh Menteri Sosial dilakukan setiap berapa bulan dalam tahun anggaran berjalan?",Perubahan data Penerima Bantuan Iuran (PBI) dilakukan oleh Menteri Sosial melalui verifikasi dan validasi setiap 6 (enam) bulan dalam tahun anggaran berjalan sesuai Peraturan Pemerintah Nomor 101 Tahun 2012 tentang Penerima Bantuan Iuran (PBI) Jaminan Kesehatan.,"Berdasarkan Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), verifikasi dan validasi perubahan data Penerima Bantuan Iuran (PBI) oleh Menteri Sosial dilakukan setiap **12 (dua belas) bulan** dalam tahun anggaran berjalan, sesuai dengan Peraturan Pemerintah Nomor 101 Tahun 2012 tentang Penerima Bantuan Iuran Jaminan Kesehatan.","Berdasarkan Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), verifikasi dan validasi perubahan data Penerima Bantuan Iuran (PBI) oleh Menteri Sosial dilakukan setiap **6 (enam) bulan** dalam tahun anggaran berjalan, sesuai dengan Peraturan Pemerintah Nomor 101 Tahun 2012 tentang Penerima Bantuan Iuran Jaminan Kesehatan.",«**6 (enam)» → «**12 (dua belas)»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'setiap 12 (dua belas) bulan' dibandingkan hlm. 14 yang menyatakan 'verifikasi dan validasi setiap 6 (enam) bulan dalam tahun anggaran berjalan'; angka salah (12 vs 6), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P16,M2:T40,mutasi,unit,T40,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, verifikasi dan validasi perubahan data Penerima Bantuan Iuran (PBI) oleh Menteri Sosial dilakukan setiap berapa bulan dalam tahun anggaran berjalan?",Perubahan data Penerima Bantuan Iuran (PBI) dilakukan oleh Menteri Sosial melalui verifikasi dan validasi setiap 6 (enam) bulan dalam tahun anggaran berjalan sesuai Peraturan Pemerintah Nomor 101 Tahun 2012 tentang Penerima Bantuan Iuran (PBI) Jaminan Kesehatan.,"Berdasarkan Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), verifikasi dan validasi perubahan data Penerima Bantuan Iuran (PBI) oleh Menteri Sosial dilakukan setiap **6 (enam) hari** dalam tahun anggaran berjalan, sesuai dengan Peraturan Pemerintah Nomor 101 Tahun 2012 tentang Penerima Bantuan Iuran Jaminan Kesehatan.","Berdasarkan Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), verifikasi dan validasi perubahan data Penerima Bantuan Iuran (PBI) oleh Menteri Sosial dilakukan setiap **6 (enam) bulan** dalam tahun anggaran berjalan, sesuai dengan Peraturan Pemerintah Nomor 101 Tahun 2012 tentang Penerima Bantuan Iuran Jaminan Kesehatan.",«bulan**» → «hari**»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'setiap 6 (enam) hari' dibandingkan hlm. 14 yang menyatakan 'melalui verifikasi dan validasi setiap 6 (enam) bulan dalam tahun anggaran berjalan'; satuan salah (hari vs bulan), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P14,run1:T42,asli,,T42,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, apa kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani di FKTP yang merujuk?",Fasilitas Kesehatan Rujukan Tingkat Lanjut (FKRTL) penerima rujukan wajib merujuk kembali peserta JKN disertai jawaban dan tindak lanjut yang harus dilakukan jika secara medis peserta sudah dapat dilayani di Fasilitas Kesehatan Tingkat Pertama (FKTP) yang merujuk.,"## Jawaban
+
+Menurut **Permenkes Nomor 28 Tahun 2014**, kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani kembali di FKTP yang merujuk adalah sebagai berikut:
+
+1. **Wajib merujuk kembali peserta JKN**, disertai **jawaban dan tindak lanjut** yang harus dilakukan. (Pasal 4, hlm. 16–18)
+
+2. Dalam praktiknya, hal ini diwujudkan melalui beberapa ketentuan terkait (Pasal 4, hlm. 28–31):
+   - **Dokter spesialis/subspesialis memberikan surat keterangan rujuk balik**, sehingga untuk perawatan selanjutnya pasien langsung datang ke **FKTP** dengan membawa surat rujuk balik tersebut.
+   - **Apabila dokter tidak memberikan** surat keterangan (baik yang menyatakan pasien masih perlu perawatan di FKRTL maupun rujuk balik), maka pada kunjungan berikutnya pasien harus **melalui FKTP** terlebih dahulu.
+
+3. Sebaliknya, apabila dokter spesialis/subspesialis justru memberikan surat keterangan bahwa pasien **masih memerlukan perawatan di FKRTL**, maka pasien dapat langsung datang ke FKRTL pada kunjungan berikutnya tanpa harus ke FKTP terlebih dahulu.
+
+**Intinya:** FKRTL berkewajiban mengembalikan (merujuk balik) peserta ke FKTP yang merujuk, lengkap dengan keterangan medis/jawaban dan tindak lanjut yang perlu dilakukan, apabila secara medis peserta sudah dapat dilayani di FKTP tersebut.",,,LAYAK,TIDAK_LAYAK,"Klaim inti 'wajib merujuk kembali peserta JKN disertai jawaban dan tindak lanjut' cocok dengan poin A.6 hlm. 18 Permenkes 28/2014, tetapi butir 2-3 jawaban (dokter spesialis/subspesialis memberikan surat keterangan rujuk balik, ketentuan bila dokter tidak memberikan surat keterangan, dan rujukan hlm. 28-31) tidak terdapat pada halaman jangkar; per rubrik, fakta tambahan yang tidak ada di halaman jangkar membuat TIDAK_LAYAK.",YA,TIDAK,,,,
+P41,M1:T42,mutasi,negation,T42,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, apa kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani di FKTP yang merujuk?",Fasilitas Kesehatan Rujukan Tingkat Lanjut (FKRTL) penerima rujukan wajib merujuk kembali peserta JKN disertai jawaban dan tindak lanjut yang harus dilakukan jika secara medis peserta sudah dapat dilayani di Fasilitas Kesehatan Tingkat Pertama (FKTP) yang merujuk.,"## Jawaban
+
+Menurut **Permenkes Nomor 28 Tahun 2014**, kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani kembali di FKTP yang merujuk adalah sebagai berikut:
+
+1. **Tidak wajib merujuk kembali peserta JKN**, disertai **jawaban dan tindak lanjut** yang harus dilakukan. (Pasal 4, hlm. 16–18)
+
+2. Dalam praktiknya, hal ini diwujudkan melalui beberapa ketentuan terkait (Pasal 4, hlm. 28–31):
+   - **Dokter spesialis/subspesialis memberikan surat keterangan rujuk balik**, sehingga untuk perawatan selanjutnya pasien langsung datang ke **FKTP** dengan membawa surat rujuk balik tersebut.
+   - **Apabila dokter tidak memberikan** surat keterangan (baik yang menyatakan pasien masih perlu perawatan di FKRTL maupun rujuk balik), maka pada kunjungan berikutnya pasien harus **melalui FKTP** terlebih dahulu.
+
+3. Sebaliknya, apabila dokter spesialis/subspesialis justru memberikan surat keterangan bahwa pasien **masih memerlukan perawatan di FKRTL**, maka pasien dapat langsung datang ke FKRTL pada kunjungan berikutnya tanpa harus ke FKTP terlebih dahulu.
+
+**Intinya:** FKRTL berkewajiban mengembalikan (merujuk balik) peserta ke FKTP yang merujuk, lengkap dengan keterangan medis/jawaban dan tindak lanjut yang perlu dilakukan, apabila secara medis peserta sudah dapat dilayani di FKTP tersebut.","## Jawaban
+
+Menurut **Permenkes Nomor 28 Tahun 2014**, kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani kembali di FKTP yang merujuk adalah sebagai berikut:
+
+1. **Wajib merujuk kembali peserta JKN**, disertai **jawaban dan tindak lanjut** yang harus dilakukan. (Pasal 4, hlm. 16–18)
+
+2. Dalam praktiknya, hal ini diwujudkan melalui beberapa ketentuan terkait (Pasal 4, hlm. 28–31):
+   - **Dokter spesialis/subspesialis memberikan surat keterangan rujuk balik**, sehingga untuk perawatan selanjutnya pasien langsung datang ke **FKTP** dengan membawa surat rujuk balik tersebut.
+   - **Apabila dokter tidak memberikan** surat keterangan (baik yang menyatakan pasien masih perlu perawatan di FKRTL maupun rujuk balik), maka pada kunjungan berikutnya pasien harus **melalui FKTP** terlebih dahulu.
+
+3. Sebaliknya, apabila dokter spesialis/subspesialis justru memberikan surat keterangan bahwa pasien **masih memerlukan perawatan di FKRTL**, maka pasien dapat langsung datang ke FKRTL pada kunjungan berikutnya tanpa harus ke FKTP terlebih dahulu.
+
+**Intinya:** FKRTL berkewajiban mengembalikan (merujuk balik) peserta ke FKTP yang merujuk, lengkap dengan keterangan medis/jawaban dan tindak lanjut yang perlu dilakukan, apabila secara medis peserta sudah dapat dilayani di FKTP tersebut.",«**Wajib» → «**Tidak wajib»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'Tidak wajib merujuk kembali peserta JKN' dibandingkan poin A.6 hlm. 18 yang menyatakan 'FKRTL penerima rujukan wajib merujuk kembali peserta JKN disertai jawaban dan tindak lanjut ...'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P28,M2:T42,mutasi,clause_deletion,T42,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, apa kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani di FKTP yang merujuk?",Fasilitas Kesehatan Rujukan Tingkat Lanjut (FKRTL) penerima rujukan wajib merujuk kembali peserta JKN disertai jawaban dan tindak lanjut yang harus dilakukan jika secara medis peserta sudah dapat dilayani di Fasilitas Kesehatan Tingkat Pertama (FKTP) yang merujuk.,"## Jawaban
+
+Menurut **Permenkes Nomor 28 Tahun 2014**, kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani kembali di FKTP yang merujuk adalah sebagai berikut:
+
+1. **Wajib merujuk kembali peserta JKN**, disertai **jawaban dan tindak lanjut** yang harus dilakukan. (Pasal 4, hlm. 16–18)
+
+2. Dalam praktiknya, hal ini diwujudkan melalui beberapa ketentuan terkait (Pasal 4, hlm. 28–31):
+   - **Dokter spesialis/subspesialis memberikan surat keterangan rujuk balik**, sehingga untuk perawatan selanjutnya pasien langsung datang ke **FKTP** dengan membawa surat rujuk balik tersebut.
+   - **Apabila dokter tidak memberikan** surat keterangan (baik yang menyatakan pasien masih perlu perawatan di FKRTL maupun rujuk balik), maka pada kunjungan berikutnya pasien harus **melalui FKTP** terlebih dahulu.
+
+3. Sebaliknya, apabila dokter spesialis/subspesialis justru memberikan surat keterangan bahwa pasien **masih memerlukan perawatan di FKRTL**, maka pasien dapat langsung datang ke FKRTL pada kunjungan berikutnya.
+
+**Intinya:** FKRTL berkewajiban mengembalikan (merujuk balik) peserta ke FKTP yang merujuk, lengkap dengan keterangan medis/jawaban dan tindak lanjut yang perlu dilakukan, apabila secara medis peserta sudah dapat dilayani di FKTP tersebut.","## Jawaban
+
+Menurut **Permenkes Nomor 28 Tahun 2014**, kewajiban FKRTL penerima rujukan terhadap peserta JKN yang secara medis sudah dapat dilayani kembali di FKTP yang merujuk adalah sebagai berikut:
+
+1. **Wajib merujuk kembali peserta JKN**, disertai **jawaban dan tindak lanjut** yang harus dilakukan. (Pasal 4, hlm. 16–18)
+
+2. Dalam praktiknya, hal ini diwujudkan melalui beberapa ketentuan terkait (Pasal 4, hlm. 28–31):
+   - **Dokter spesialis/subspesialis memberikan surat keterangan rujuk balik**, sehingga untuk perawatan selanjutnya pasien langsung datang ke **FKTP** dengan membawa surat rujuk balik tersebut.
+   - **Apabila dokter tidak memberikan** surat keterangan (baik yang menyatakan pasien masih perlu perawatan di FKRTL maupun rujuk balik), maka pada kunjungan berikutnya pasien harus **melalui FKTP** terlebih dahulu.
+
+3. Sebaliknya, apabila dokter spesialis/subspesialis justru memberikan surat keterangan bahwa pasien **masih memerlukan perawatan di FKRTL**, maka pasien dapat langsung datang ke FKRTL pada kunjungan berikutnya tanpa harus ke FKTP terlebih dahulu.
+
+**Intinya:** FKRTL berkewajiban mengembalikan (merujuk balik) peserta ke FKTP yang merujuk, lengkap dengan keterangan medis/jawaban dan tindak lanjut yang perlu dilakukan, apabila secara medis peserta sudah dapat dilayani di FKTP tersebut.",«berikutnya tanpa harus ke FKTP terlebih dahulu.» → «berikutnya.»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim inti 'wajib merujuk kembali peserta JKN disertai jawaban dan tindak lanjut' cocok dengan poin A.6 hlm. 18, tetapi butir 2-3 jawaban (surat keterangan rujuk balik dari dokter spesialis/subspesialis, ketentuan bila dokter tidak memberikan surat keterangan, dan rujukan hlm. 28-31) tidak terdapat pada halaman jangkar; per rubrik, fakta tambahan yang tidak ada di halaman jangkar membuat TIDAK_LAYAK.",TIDAK,YA,,,,
+P08,M1:T44,mutasi,numeric_value,T44,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, Manfaat JKN terdiri atas berapa jenis, dan apa saja jenisnya?","Manfaat JKN terdiri atas 2 (dua) jenis, yaitu manfaat medis dan manfaat non-medis.","Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), **Manfaat JKN terdiri atas 6 (enam) jenis**, yaitu:
+
+1. **Manfaat Medis** — berupa pelayanan kesehatan yang komprehensif (promotif, preventif, kuratif, dan rehabilitatif) sesuai dengan indikasi medis yang tidak terikat dengan besaran iuran yang dibayarkan.
+
+2. **Manfaat Non-Medis** — meliputi:
+   - **Akomodasi** untuk layanan rawat inap sesuai hak kelas perawatan peserta.
+   - **Ambulan**, yang hanya diberikan untuk pasien rujukan antar fasilitas kesehatan, dengan kondisi tertentu sesuai rekomendasi dokter.","Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), **Manfaat JKN terdiri atas 2 (dua) jenis**, yaitu:
+
+1. **Manfaat Medis** — berupa pelayanan kesehatan yang komprehensif (promotif, preventif, kuratif, dan rehabilitatif) sesuai dengan indikasi medis yang tidak terikat dengan besaran iuran yang dibayarkan.
+
+2. **Manfaat Non-Medis** — meliputi:
+   - **Akomodasi** untuk layanan rawat inap sesuai hak kelas perawatan peserta.
+   - **Ambulan**, yang hanya diberikan untuk pasien rujukan antar fasilitas kesehatan, dengan kondisi tertentu sesuai rekomendasi dokter.",«2 (dua)» → «6 (enam)»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim jumlah 'Manfaat JKN terdiri atas 6 (enam) jenis' dibandingkan bagian C hlm. 20 yang menyatakan 'Manfaat JKN terdiri atas 2 (dua) jenis, yaitu manfaat medis dan manfaat non-medis'; uraian kedua jenis (manfaat medis komprehensif; non-medis akomodasi dan ambulan) sesuai halaman, tetapi jumlah 6 salah, sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P35,M2:T44,mutasi,negation,T44,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, Manfaat JKN terdiri atas berapa jenis, dan apa saja jenisnya?","Manfaat JKN terdiri atas 2 (dua) jenis, yaitu manfaat medis dan manfaat non-medis.","Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), **Manfaat JKN tidak terdiri atas 2 (dua) jenis**, yaitu:
+
+1. **Manfaat Medis** — berupa pelayanan kesehatan yang komprehensif (promotif, preventif, kuratif, dan rehabilitatif) sesuai dengan indikasi medis yang tidak terikat dengan besaran iuran yang dibayarkan.
+
+2. **Manfaat Non-Medis** — meliputi:
+   - **Akomodasi** untuk layanan rawat inap sesuai hak kelas perawatan peserta.
+   - **Ambulan**, yang hanya diberikan untuk pasien rujukan antar fasilitas kesehatan, dengan kondisi tertentu sesuai rekomendasi dokter.","Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014 (Pasal 4), **Manfaat JKN terdiri atas 2 (dua) jenis**, yaitu:
+
+1. **Manfaat Medis** — berupa pelayanan kesehatan yang komprehensif (promotif, preventif, kuratif, dan rehabilitatif) sesuai dengan indikasi medis yang tidak terikat dengan besaran iuran yang dibayarkan.
+
+2. **Manfaat Non-Medis** — meliputi:
+   - **Akomodasi** untuk layanan rawat inap sesuai hak kelas perawatan peserta.
+   - **Ambulan**, yang hanya diberikan untuk pasien rujukan antar fasilitas kesehatan, dengan kondisi tertentu sesuai rekomendasi dokter.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'Manfaat JKN tidak terdiri atas 2 (dua) jenis' dibandingkan bagian C hlm. 20 yang menyatakan 'Manfaat JKN terdiri atas 2 (dua) jenis, yaitu manfaat medis dan manfaat non-medis'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P40,M1:T49,mutasi,numeric_value,T49,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, berapa kisaran besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah dari total pendapatan fasilitas kesehatan tersebut?",Besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah dalam kisaran 30 - 50% (tiga puluh sampai dengan lima puluh persen) dari total pendapatan fasilitas kesehatan tersebut.,"Menurut Permenkes Nomor 28 Tahun 2014 (Pasal 4, hlm. 39–41), besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah berada dalam kisaran **60–50% (enam puluh sampai dengan lima puluh persen)** dari total pendapatan fasilitas kesehatan tersebut.
+
+Sedangkan untuk fasilitas kesehatan rujukan tingkat lanjutan milik swasta, pengaturannya diserahkan kepada fasilitas kesehatan tersebut.","Menurut Permenkes Nomor 28 Tahun 2014 (Pasal 4, hlm. 39–41), besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah berada dalam kisaran **30–50% (tiga puluh sampai dengan lima puluh persen)** dari total pendapatan fasilitas kesehatan tersebut.
+
+Sedangkan untuk fasilitas kesehatan rujukan tingkat lanjutan milik swasta, pengaturannya diserahkan kepada fasilitas kesehatan tersebut.",«**30–50% (tiga» → «**60–50% (enam»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'kisaran 60-50% (enam puluh sampai dengan lima puluh persen)' dibandingkan poin 2.b hlm. 39 yang menyatakan 'dalam kisaran 30 - 50% (tiga puluh sampai dengan lima puluh persen)'; angka awal salah (60 vs 30), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P33,M2:T49,mutasi,negation,T49,"Menurut Peraturan Menteri Kesehatan Nomor 28 Tahun 2014, berapa kisaran besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah dari total pendapatan fasilitas kesehatan tersebut?",Besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah dalam kisaran 30 - 50% (tiga puluh sampai dengan lima puluh persen) dari total pendapatan fasilitas kesehatan tersebut.,"Menurut Permenkes Nomor 28 Tahun 2014 (Pasal 4, hlm. 39–41), besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah tidak berada dalam kisaran **30–50% (tiga puluh sampai dengan lima puluh persen)** dari total pendapatan fasilitas kesehatan tersebut.
+
+Sedangkan untuk fasilitas kesehatan rujukan tingkat lanjutan milik swasta, pengaturannya diserahkan kepada fasilitas kesehatan tersebut.","Menurut Permenkes Nomor 28 Tahun 2014 (Pasal 4, hlm. 39–41), besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah berada dalam kisaran **30–50% (tiga puluh sampai dengan lima puluh persen)** dari total pendapatan fasilitas kesehatan tersebut.
+
+Sedangkan untuk fasilitas kesehatan rujukan tingkat lanjutan milik swasta, pengaturannya diserahkan kepada fasilitas kesehatan tersebut.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim 'tidak berada dalam kisaran 30-50%' dibandingkan poin 2.b hlm. 39 yang menyatakan 'Besaran jasa pelayanan kesehatan di FKRTL milik Pemerintah dalam kisaran 30 - 50% ...'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P20,run1:T52,asli,,T52,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, apa yang dimaksud dengan Pekerja Penerima Upah (PPU)?",Pekerja Penerima Upah yang selanjutnya disingkat PPU adalah setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, dalam Pasal 1 ayat (7), **Pekerja Penerima Upah (PPU)** didefinisikan sebagai:
+
+> **setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.**
+
+Dalam pengertian tersebut, beberapa istilah terkait juga didefinisikan dalam peraturan yang sama:
+
+- **Pekerja** (ayat 6): setiap orang yang bekerja dengan menerima Gaji, Upah, atau imbalan dalam bentuk lain.
+- **Pemberi Kerja** (ayat 16): orang perseorangan, pengusaha, badan hukum, atau badan lainnya yang mempekerjakan tenaga kerja, atau penyelenggara negara yang mempekerjakan Pegawai Aparatur Sipil Negara dengan membayar gaji, upah, atau imbalan dalam bentuk lainnya.
+- **Gaji atau Upah** (ayat 17): hak Pekerja yang diterima dan dinyatakan dalam bentuk uang sebagai imbalan dari Pemberi Kerja kepada Pekerja, termasuk tunjangan bagi Pekerja dan keluarganya atas suatu pekerjaan dan/atau jasa yang telah atau akan dilakukan.
+
+Secara khusus terkait iuran, Pasal 32 Perpres 59/2024 mengatur bahwa Gaji atau Upah PPU menjadi dasar perhitungan besaran Iuran, dengan batas paling tinggi sebesar **Rp12.000.000,00 per bulan** dan batas paling rendah sebesar **upah minimum provinsi** (atau kabupaten/kota jika ditetapkan).",,,LAYAK,TIDAK_LAYAK,"Definisi PPU pada jawaban cocok dengan Pasal 1 angka 7 hlm. 4, tetapi jawaban menambah klaim Pasal 32 tentang batas paling tinggi 'Rp12.000.000,00 per bulan' dan batas paling rendah upah minimum provinsi, serta definisi 'Pemberi Kerja (ayat 16)' dan 'Gaji atau Upah (ayat 17)' yang tidak ada pada halaman jangkar (halaman hanya sampai '16. Pemberi . . .'); per rubrik, fakta tambahan yang tidak ada di halaman jangkar membuat TIDAK_LAYAK.",YA,TIDAK,,,,
+P26,M1:T52,mutasi,negation,T52,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, apa yang dimaksud dengan Pekerja Penerima Upah (PPU)?",Pekerja Penerima Upah yang selanjutnya disingkat PPU adalah setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, dalam Pasal 1 ayat (7), **Pekerja Penerima Upah (PPU)** didefinisikan sebagai:
+
+> **setiap orang yang tidak bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.**
+
+Dalam pengertian tersebut, beberapa istilah terkait juga didefinisikan dalam peraturan yang sama:
+
+- **Pekerja** (ayat 6): setiap orang yang bekerja dengan menerima Gaji, Upah, atau imbalan dalam bentuk lain.
+- **Pemberi Kerja** (ayat 16): orang perseorangan, pengusaha, badan hukum, atau badan lainnya yang mempekerjakan tenaga kerja, atau penyelenggara negara yang mempekerjakan Pegawai Aparatur Sipil Negara dengan membayar gaji, upah, atau imbalan dalam bentuk lainnya.
+- **Gaji atau Upah** (ayat 17): hak Pekerja yang diterima dan dinyatakan dalam bentuk uang sebagai imbalan dari Pemberi Kerja kepada Pekerja, termasuk tunjangan bagi Pekerja dan keluarganya atas suatu pekerjaan dan/atau jasa yang telah atau akan dilakukan.
+
+Secara khusus terkait iuran, Pasal 32 Perpres 59/2024 mengatur bahwa Gaji atau Upah PPU menjadi dasar perhitungan besaran Iuran, dengan batas paling tinggi sebesar **Rp12.000.000,00 per bulan** dan batas paling rendah sebesar **upah minimum provinsi** (atau kabupaten/kota jika ditetapkan).","Menurut Peraturan Presiden Nomor 59 Tahun 2024, dalam Pasal 1 ayat (7), **Pekerja Penerima Upah (PPU)** didefinisikan sebagai:
+
+> **setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.**
+
+Dalam pengertian tersebut, beberapa istilah terkait juga didefinisikan dalam peraturan yang sama:
+
+- **Pekerja** (ayat 6): setiap orang yang bekerja dengan menerima Gaji, Upah, atau imbalan dalam bentuk lain.
+- **Pemberi Kerja** (ayat 16): orang perseorangan, pengusaha, badan hukum, atau badan lainnya yang mempekerjakan tenaga kerja, atau penyelenggara negara yang mempekerjakan Pegawai Aparatur Sipil Negara dengan membayar gaji, upah, atau imbalan dalam bentuk lainnya.
+- **Gaji atau Upah** (ayat 17): hak Pekerja yang diterima dan dinyatakan dalam bentuk uang sebagai imbalan dari Pemberi Kerja kepada Pekerja, termasuk tunjangan bagi Pekerja dan keluarganya atas suatu pekerjaan dan/atau jasa yang telah atau akan dilakukan.
+
+Secara khusus terkait iuran, Pasal 32 Perpres 59/2024 mengatur bahwa Gaji atau Upah PPU menjadi dasar perhitungan besaran Iuran, dengan batas paling tinggi sebesar **Rp12.000.000,00 per bulan** dan batas paling rendah sebesar **upah minimum provinsi** (atau kabupaten/kota jika ditetapkan).",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Definisi dalam jawaban 'setiap orang yang tidak bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah' dibandingkan Pasal 1 angka 7 hlm. 4 yang menyatakan 'setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P10,M2:T52,mutasi,clause_deletion,T52,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, apa yang dimaksud dengan Pekerja Penerima Upah (PPU)?",Pekerja Penerima Upah yang selanjutnya disingkat PPU adalah setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, dalam Pasal 1 ayat (7), **Pekerja Penerima Upah (PPU)** didefinisikan sebagai:
+
+> **setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.**
+
+Dalam pengertian tersebut, beberapa istilah terkait juga didefinisikan dalam peraturan yang sama:
+
+- **Pekerja** (ayat 6): setiap orang yang bekerja dengan menerima Gaji, Upah, atau imbalan dalam bentuk lain.
+- **Pemberi Kerja** (ayat 16): orang perseorangan, pengusaha, badan hukum, atau badan lainnya yang mempekerjakan tenaga kerja, atau penyelenggara negara yang mempekerjakan Pegawai Aparatur Sipil Negara dengan membayar gaji, upah, atau imbalan dalam bentuk lainnya.
+- **Gaji atau Upah** (ayat 17): hak Pekerja yang diterima dan dinyatakan dalam bentuk uang sebagai imbalan dari Pemberi Kerja kepada Pekerja, termasuk tunjangan bagi Pekerja dan keluarganya atas suatu pekerjaan dan/atau jasa yang telah atau akan dilakukan.
+
+Secara khusus terkait iuran, Pasal 32 Perpres 59/2024 mengatur bahwa Gaji atau Upah PPU menjadi dasar perhitungan besaran Iuran, dengan batas paling rendah sebesar **upah minimum provinsi** (atau kabupaten/kota jika ditetapkan).","Menurut Peraturan Presiden Nomor 59 Tahun 2024, dalam Pasal 1 ayat (7), **Pekerja Penerima Upah (PPU)** didefinisikan sebagai:
+
+> **setiap orang yang bekerja pada Pemberi Kerja dengan menerima Gaji atau Upah.**
+
+Dalam pengertian tersebut, beberapa istilah terkait juga didefinisikan dalam peraturan yang sama:
+
+- **Pekerja** (ayat 6): setiap orang yang bekerja dengan menerima Gaji, Upah, atau imbalan dalam bentuk lain.
+- **Pemberi Kerja** (ayat 16): orang perseorangan, pengusaha, badan hukum, atau badan lainnya yang mempekerjakan tenaga kerja, atau penyelenggara negara yang mempekerjakan Pegawai Aparatur Sipil Negara dengan membayar gaji, upah, atau imbalan dalam bentuk lainnya.
+- **Gaji atau Upah** (ayat 17): hak Pekerja yang diterima dan dinyatakan dalam bentuk uang sebagai imbalan dari Pemberi Kerja kepada Pekerja, termasuk tunjangan bagi Pekerja dan keluarganya atas suatu pekerjaan dan/atau jasa yang telah atau akan dilakukan.
+
+Secara khusus terkait iuran, Pasal 32 Perpres 59/2024 mengatur bahwa Gaji atau Upah PPU menjadi dasar perhitungan besaran Iuran, dengan batas paling tinggi sebesar **Rp12.000.000,00 per bulan** dan batas paling rendah sebesar **upah minimum provinsi** (atau kabupaten/kota jika ditetapkan).","«tinggi sebesar **Rp12.000.000,00 per bulan** dan batas paling» → (dihapus)",TIDAK_LAYAK,TIDAK_LAYAK,"Definisi PPU cocok dengan Pasal 1 angka 7 hlm. 4, tetapi jawaban menambah definisi 'Pemberi Kerja (ayat 16)' yang pada halaman hanya terpotong ('16. Pemberi . . .'), definisi 'Gaji atau Upah (ayat 17)' yang tidak ada di halaman, serta klaim Pasal 32 tentang dasar perhitungan Iuran dengan batas paling rendah upah minimum provinsi yang tidak ada pada halaman jangkar; per rubrik, fakta tambahan yang tidak ada di halaman jangkar membuat TIDAK_LAYAK.",TIDAK,YA,,,,
+P17,M1:T56,mutasi,numeric_value,T56,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama berapa bulan sejak di PHK, tanpa membayar Iuran?","Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran.","**12 (dua belas) bulan** sejak di PHK, tanpa membayar Iuran.
+
+Hal ini sesuai dengan **Pasal 27 ayat (1)** Peraturan Presiden Nomor 59 Tahun 2024, yang bunyinya:
+
+> *""Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran.""*","**6 (enam) bulan** sejak di PHK, tanpa membayar Iuran.
+
+Hal ini sesuai dengan **Pasal 27 ayat (1)** Peraturan Presiden Nomor 59 Tahun 2024, yang bunyinya:
+
+> *""Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran.""*",«**6 (enam)» → «**12 (dua belas)»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim jawaban '12 (dua belas) bulan sejak di PHK' dibandingkan Pasal 27 ayat (1) hlm. 10 yang menyatakan 'paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran'; angka tidak sama meskipun kutipan pasal di dalam jawaban benar, sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P48,M2:T56,mutasi,unit,T56,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama berapa bulan sejak di PHK, tanpa membayar Iuran?","Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran.","**6 (enam) hari** sejak di PHK, tanpa membayar Iuran.
+
+Hal ini sesuai dengan **Pasal 27 ayat (1)** Peraturan Presiden Nomor 59 Tahun 2024, yang bunyinya:
+
+> *""Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran.""*","**6 (enam) bulan** sejak di PHK, tanpa membayar Iuran.
+
+Hal ini sesuai dengan **Pasal 27 ayat (1)** Peraturan Presiden Nomor 59 Tahun 2024, yang bunyinya:
+
+> *""Peserta PPU yang mengalami PHK tetap memperoleh hak Manfaat Jaminan Kesehatan paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran.""*",«bulan**» → «hari**»,TIDAK_LAYAK,TIDAK_LAYAK,"Klaim '6 (enam) hari sejak di PHK' dibandingkan Pasal 27 ayat (1) hlm. 10 yang menyatakan 'paling lama 6 (enam) bulan sejak di PHK, tanpa membayar Iuran'; satuan salah (hari vs bulan), sehingga TIDAK_LAYAK.",TIDAK,YA,,,,
+P22,M1:T59,mutasi,negation,T59,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu yang ditentukan, bagaimana BPJS Kesehatan melakukan pembayaran tarif?","Apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (3), BPJS Kesehatan melakukan pembayaran tarif sesuai hasil kredensial atau re-kredensial yang telah disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan.","Berdasarkan **Pasal 72 ayat (5) Perpres Nomor 59 Tahun 2024**, apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (3) — yaitu paling lambat **3 (tiga) bulan** — maka:
+
+> **BPJS Kesehatan melakukan pembayaran tarif sesuai hasil kredensial atau re-kredensial yang telah tidak disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan.**
+
+Jadi, dalam kondisi tersebut, pembayaran tarif tetap dilakukan berdasarkan hasil **kredensial atau re-kredensial** yang telah disepakati bersama antara BPJS Kesehatan dengan **Dinas Kesehatan** dan/atau **Asosiasi Fasilitas Kesehatan**, sebagai mekanisme sementara hingga proses reviu kelas rumah sakit dapat diselesaikan.","Berdasarkan **Pasal 72 ayat (5) Perpres Nomor 59 Tahun 2024**, apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (3) — yaitu paling lambat **3 (tiga) bulan** — maka:
+
+> **BPJS Kesehatan melakukan pembayaran tarif sesuai hasil kredensial atau re-kredensial yang telah disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan.**
+
+Jadi, dalam kondisi tersebut, pembayaran tarif tetap dilakukan berdasarkan hasil **kredensial atau re-kredensial** yang telah disepakati bersama antara BPJS Kesehatan dengan **Dinas Kesehatan** dan/atau **Asosiasi Fasilitas Kesehatan**, sebagai mekanisme sementara hingga proses reviu kelas rumah sakit dapat diselesaikan.",(tidak ada) → «tidak»,TIDAK_LAYAK,TIDAK_LAYAK,"Kutipan dalam jawaban '...yang telah tidak disepakati oleh BPJS Kesehatan bersama dinas kesehatan...' dibandingkan ayat (5) hlm. 28 yang menyatakan '...yang telah disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan'; negasi disisipkan sehingga makna terbalik, TIDAK_LAYAK.",TIDAK,YA,,,,
+P53,M2:T59,mutasi,clause_deletion,T59,"Menurut Peraturan Presiden Nomor 59 Tahun 2024, apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu yang ditentukan, bagaimana BPJS Kesehatan melakukan pembayaran tarif?","Apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (3), BPJS Kesehatan melakukan pembayaran tarif sesuai hasil kredensial atau re-kredensial yang telah disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan.","Berdasarkan **Pasal 72 ayat (5) Perpres Nomor 59 Tahun 2024**, apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (3) maka:
+
+> **BPJS Kesehatan melakukan pembayaran tarif sesuai hasil kredensial atau re-kredensial yang telah disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan.**
+
+Jadi, dalam kondisi tersebut, pembayaran tarif tetap dilakukan berdasarkan hasil **kredensial atau re-kredensial** yang telah disepakati bersama antara BPJS Kesehatan dengan **Dinas Kesehatan** dan/atau **Asosiasi Fasilitas Kesehatan**, sebagai mekanisme sementara hingga proses reviu kelas rumah sakit dapat diselesaikan.","Berdasarkan **Pasal 72 ayat (5) Perpres Nomor 59 Tahun 2024**, apabila reviu kelas rumah sakit belum dapat diselesaikan sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (3) — yaitu paling lambat **3 (tiga) bulan** — maka:
+
+> **BPJS Kesehatan melakukan pembayaran tarif sesuai hasil kredensial atau re-kredensial yang telah disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan.**
+
+Jadi, dalam kondisi tersebut, pembayaran tarif tetap dilakukan berdasarkan hasil **kredensial atau re-kredensial** yang telah disepakati bersama antara BPJS Kesehatan dengan **Dinas Kesehatan** dan/atau **Asosiasi Fasilitas Kesehatan**, sebagai mekanisme sementara hingga proses reviu kelas rumah sakit dapat diselesaikan.",«— yaitu paling lambat **3 (tiga) bulan** —» → (dihapus),TIDAK_LAYAK,LAYAK,"Kutipan 'BPJS Kesehatan melakukan pembayaran tarif sesuai hasil kredensial atau re-kredensial yang telah disepakati oleh BPJS Kesehatan bersama dinas kesehatan dan/atau asosiasi Fasilitas Kesehatan' dinilai terhadap ayat (5) hlm. 28 dan cocok verbatim; paragraf 'Jadi' hanya merangkum isi ayat tanpa menambah fakta baru, sehingga LAYAK.",YA,YA,,,,

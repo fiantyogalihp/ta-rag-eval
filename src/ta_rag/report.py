@@ -332,6 +332,24 @@ def figures(stage_a: list[dict], stage_b: list[dict], out_dir: Path) -> None:
         fig.tight_layout(); fig.savefig(out_dir / name, dpi=200); plt.close(fig)
 
 
+def figures_naskah(stage_a: list[dict], stage_b: list[dict], out_dir: Path) -> None:
+    """Kurva sweep untuk naskah: tanpa pita CI dan tanpa judul (caption naskah yang memuatnya); gaya garis dan penanda berbeda agar terbaca pada cetak abu-abu."""
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    for rows, xkey, xlabel, name in ((stage_a, "w_s", "Bobot skor semantik w_s (%)", "fig_stage_A_naskah.png"),
+                                     (stage_b, "accept", "Ambang ACCEPT t (%)", "fig_stage_B_naskah.png")):
+        s = series_ci(rows, xkey, 100)
+        fig, ax = plt.subplots(figsize=(6.2, 3.2))
+        ax.plot(s["xs"], s["car"], label="CAR: jawaban asli LAYAK yang diterima", color="#1f77b4", linestyle="-", marker="o", markevery=10)
+        # markevery=(5, 10): penanda FAR bergeser setengah langkah agar tidak menutupi penanda CAR di segmen tempat kedua kurva berimpit
+        ax.plot(s["xs"], s["far"], label="FAR: mutasi yang diterima", color="#d62728", linestyle="--", marker="s", markevery=(5, 10))
+        ax.set_xlabel(xlabel); ax.set_ylabel("Persentase (%)"); ax.set_ylim(-3, 103); ax.legend(fontsize=8); ax.grid(alpha=0.3)
+        fig.tight_layout(); fig.savefig(out_dir / name, dpi=200); plt.close(fig)
+
+
 def build_report(results_dir, cases_path, labels_path, out_dir, latency_path=None, relabel_path=None) -> dict:
     res, out = Path(results_dir) / "I", Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)

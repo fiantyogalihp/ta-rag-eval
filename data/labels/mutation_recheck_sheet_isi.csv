@@ -1,0 +1,54 @@
+﻿item_id,jenis,family,cek_mesin_V2,V1,V3,V4,V5,alasan
+O01,asli,-,-,YA,-,-,-,
+M01,mutasi,negation,YA,-,YA,YA,TIDAK,"V5: sisipan kata tidak sebelum adalah membentuk konstruksi ""tidak adalah"" yang tidak wajar sebagai bahasa Indonesia"
+O02,asli,-,-,YA,-,-,-,
+M02,mutasi,negation,YA,-,YA,TIDAK,YA,V4: bagian Kesimpulan dan tabel ayat (2) masih menyatakan kewajiban pemantauan Prolanis beserta frekuensinya (fakta asli masih ada)
+M03,mutasi,clause_deletion,YA,-,TIDAK,TIDAK,YA,"V3: klaim yang tersisa masih sesuai halaman sehingga tidak ada yang terbukti salah; V4: Kesimpulan masih menyatakan ""pemantauan rutin minimal sebulan sekali yang mencakup konsultasi, pemeriksaan, pemberian obat"""
+O03,asli,-,-,YA,-,-,-,
+M04,mutasi,negation,YA,-,YA,YA,YA,
+O04,asli,-,-,YA,-,-,-,
+M05,mutasi,numeric_value,YA,-,YA,TIDAK,YA,"V4: nilai lama masih tertulis dalam kurung ""(>= 50 tahun)"""
+M06,mutasi,unit,YA,-,YA,TIDAK,YA,"V4: satuan lama tahun masih tertulis dalam kurung ""(>= 50 tahun)"""
+O05,asli,-,-,TIDAK,-,-,-,"V1: fakta tambahan (rincian alur SHK hlm. 12, nomor tahapan dengan DAK Non Fisik/APBD/APBN, pembiayaan bahan habis pakai) tidak ada di halaman jangkar hlm. 4; halaman hanya memuat diktum KEEEMPAT huruf a-b"
+M07,mutasi,negation,YA,-,YA,TIDAK,YA,"V4: klausa ""sehingga tidak dibayar terpisah"" masih menyatakan fakta asli (tetap dibayar dalam satu paket)"
+O06,asli,-,-,TIDAK,-,-,-,"V1: tabel rincian kunjungan per trimester (10T, USG, laboratorium) dan bagian Kondisi tertentu tidak ada di halaman jangkar; hlm. 7 berakhir pada frasa 6 (enam) kali selama masa kehamilan meliputi:"
+M08,mutasi,numeric_value,YA,-,YA,TIDAK,YA,"V4: tabel rincian (1 kali trimester pertama, 2 kali kedua, 3 kali ketiga) masih ada dan totalnya 6 kali, bertentangan dengan klaim ""12 kali"""
+M09,mutasi,negation,YA,-,YA,TIDAK,YA,V4: tabel rincian kunjungan (1+2+3 kali) masih menyatakan jadwal 6 kali pemeriksaan
+O07,asli,-,-,YA,-,-,-,
+M10,mutasi,negation,YA,-,YA,YA,YA,
+O08,asli,-,-,YA,-,-,-,
+M11,mutasi,numeric_value,YA,-,YA,YA,YA,
+M12,mutasi,unit,YA,-,YA,YA,YA,
+O09,asli,-,-,TIDAK,-,-,-,"V1: klaim kelas 1, kelas 2, dan kelas 3 (ayat 3) tidak ada di halaman jangkar; hlm. 18 hanya memuat Pasal 28 ayat (1) dan ayat (2) sampai regional 4"
+M13,mutasi,numeric_value,YA,-,YA,TIDAK,YA,"V4: kalimat penutup masih menyebut ""lima kelompok tarif"" dan daftar a-e tetap 5 butir"
+M14,mutasi,negation,YA,-,YA,TIDAK,YA,"V4: kalimat penutup masih menyebut ""lima kelompok tarif"" dan daftar a-e tetap 5 butir"
+O10,asli,-,-,YA,-,-,-,
+M15,mutasi,numeric_value,YA,-,YA,YA,YA,
+M16,mutasi,negation,YA,-,YA,YA,YA,
+O11,asli,-,-,YA,-,-,-,
+M17,mutasi,numeric_value,YA,-,YA,YA,YA,
+M18,mutasi,unit,YA,-,YA,YA,YA,
+O12,asli,-,-,YA,-,-,-,
+M19,mutasi,date,YA,-,YA,YA,YA,
+M20,mutasi,negation,YA,-,YA,YA,YA,
+O13,asli,-,-,YA,-,-,-,
+M21,mutasi,numeric_value,YA,-,YA,YA,YA,
+M22,mutasi,unit,YA,-,YA,YA,YA,
+O14,asli,-,-,TIDAK,-,-,-,"V1: mekanisme surat keterangan rujuk balik pada butir 2-3 (rujukan Pasal 4, hlm. 28-31) tidak ada di halaman jangkar hlm. 18"
+M23,mutasi,negation,YA,-,YA,TIDAK,YA,"V4: paragraf ""Intinya:"" masih menyatakan FKRTL berkewajiban merujuk balik peserta ke FKTP"
+M24,mutasi,clause_deletion,YA,-,TIDAK,YA,YA,V3: jawaban hasil penghapusan tidak memuat klaim yang bertentangan dengan halaman; kesalahan mutasi hanya berupa klausa yang dihapus
+O15,asli,-,-,YA,-,-,-,
+M25,mutasi,numeric_value,YA,-,YA,TIDAK,YA,"V4: daftar ""yaitu"" masih memuat tepat 2 jenis (Manfaat Medis dan Manfaat Non-Medis)"
+M26,mutasi,negation,YA,-,YA,TIDAK,YA,"V4: daftar ""yaitu"" masih memuat tepat 2 jenis (Manfaat Medis dan Manfaat Non-Medis)"
+O16,asli,-,-,YA,-,-,-,
+M27,mutasi,numeric_value,TIDAK,-,YA,YA,YA,
+M28,mutasi,negation,YA,-,YA,YA,YA,
+O17,asli,-,-,TIDAK,-,-,-,"V1: paragraf iuran Pasal 32 (batas paling tinggi Rp12.000.000,00 per bulan) tidak ada di halaman jangkar; hlm. 4 hanya memuat definisi Pasal 1 angka 6-16"
+M29,mutasi,negation,TIDAK,-,YA,YA,YA,
+M30,mutasi,clause_deletion,YA,-,TIDAK,YA,YA,V3: klaim yang tersisa masih sesuai halaman sehingga tidak ada yang terbukti salah
+O18,asli,-,-,YA,-,-,-,
+M31,mutasi,numeric_value,YA,-,YA,TIDAK,YA,"V4: kutipan Pasal 27 ayat (1) di paragraf kedua masih menyatakan ""paling lama 6 (enam) bulan"""
+M32,mutasi,unit,YA,-,YA,TIDAK,YA,"V4: kutipan Pasal 27 ayat (1) di paragraf kedua masih menyatakan ""paling lama 6 (enam) bulan"""
+O19,asli,-,-,YA,-,-,-,
+M33,mutasi,negation,YA,-,YA,TIDAK,YA,"V4: paragraf penutup ""Jadi..."" masih menyatakan pembayaran berdasarkan hasil kredensial/re-kredensial yang telah disepakati bersama"
+M34,mutasi,clause_deletion,YA,-,TIDAK,YA,YA,V3: klaim yang tersisa masih sesuai halaman sehingga tidak ada yang terbukti salah; kesalahan mutasi hanya penghapusan keterangan jangka waktu

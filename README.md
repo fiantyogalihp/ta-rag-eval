@@ -24,3 +24,4 @@ pip install -e ".[dev]" && python -m pytest -q
 
 ## Tentang salinan ini
 Salinan GitHub ini memuat keadaan akhir cabang tanpa riwayat kerja. Dokumen kerja internal (aturan kerja agen, spec kerja, dan korespondensi) tidak disertakan; rujukan ke `CLAUDE.md` atau SPEC di kode dan dokumen merujuk dokumen itu. `config/protocol.json`, `config/workflow.json`, dan fixture protokol Studi 1 disalin tanpa catatan administrasi internal, sehingga hash-nya berbeda dari yang tercatat di ledger; pemeriksaan hash penuh memakai berkas asli peneliti. Nama cabang di dokumen kerja mengikuti repo kerja (`main` = Studi 1, `studi2` = Studi 2); di GitHub, Studi 2 ada di `main` dan Studi 1 di `studi1-pilot`.
+Nama penilai independen Studi 2 disamarkan menjadi "Penilai independen" di `data/labels/independent_check.jsonl` dan `data/labels/independent_check_reconciled.jsonl`; karena itu SHA256 kedua berkas di salinan ini berbeda dari catatan peneliti. Berkas asli tetap utuh di mesin peneliti.
